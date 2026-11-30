@@ -1,0 +1,5883 @@
+{
+ "language": "miskito",
+ "name": "Miskito",
+ "autonym": "Miskitu",
+ "courseSource": {
+  "title": "Miskitu Aisas! (Wikibooks)",
+  "url": "https://en.wikibooks.org/wiki/Miskito/Contents",
+  "license": "CC BY-SA 4.0",
+  "note": "Lesson text, model sentences, exercises, vocabulary and review prompts are converted from the Wikibooks course without rewording."
+ },
+ "lessons": [
+  {
+   "id": "miskito-0",
+   "number": 0,
+   "title": "Pronunciation and spelling",
+   "titleEn": "",
+   "sections": [
+    {
+     "id": "vowels",
+     "heading": "Vowels",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "There are only three vowels in Miskito: **a**, **i** and **u**."
+      },
+      {
+       "type": "text",
+       "text": "According to Miskito grammars, there is a difference between long and short vowels. Any of the three vowels can be either short or long. The difference seems to be important because some words are distinguished by vowel length, such as:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "short vowel",
+         "long vowel"
+        ],
+        [
+         "**ki** *question particle*",
+         "**kî** *key*"
+        ],
+        [
+         "**wal** *with*",
+         "**wâl** *two*"
+        ],
+        [
+         "**wina** *from*",
+         "**wîna** *meat*"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "On the other hand, there is some uncertainty about the length of vowels in many words, and it is not usual to mark vowel length consistently in writing. We will mark long vowels with a circumflex accent (**â, î, û**) only in words that need to be differentiated form similar words having a short vowel."
+      }
+     ]
+    },
+    {
+     "id": "consonants",
+     "heading": "Consonants",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Miskito has the following consonants:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**p**",
+         "**t**",
+         "",
+         "**k**",
+         "",
+         ""
+        ],
+        [
+         "**b**",
+         "**d**",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "**s**",
+         "",
+         "",
+         "",
+         "**h**"
+        ],
+        [
+         "**m**",
+         "**n**",
+         "",
+         "**ng**",
+         "",
+         ""
+        ],
+        [
+         "",
+         "**l**",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "**r**",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "**y**",
+         "",
+         "**w**",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "semivowels-and-diphthongs",
+     "heading": "Semivowels and diphthongs",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "When the semivowels *y* and *w* stand between a consonant and a vowel (forming a diphthong), they are generally written as **i** and **u** respectively, although there is considerable variation on this point in written Miskito. So for example **la*i*h** *far*, **a*u*** *yes*, **ya*u*ra** *whom*, **t*i*ara** (or **tyara**) *young*, etc."
+      },
+      {
+       "type": "text",
+       "text": "**Y** is often, and **w** usually, preferred preceding a vowel, so **kwakaia** *to open*, **swiaia** *to leave*. **W** is sometimes found between two consonants, although here too it alternates with **u**, e.g. **yakwra** (or **yakura**) *tall, high*."
+      },
+      {
+       "type": "text",
+       "text": "Some uses are simply conventional, such as the spelling **-aia** (not **-aya**) in the infinitive suffix."
+      }
+     ]
+    },
+    {
+     "id": "accent-and-aspiration",
+     "heading": "Accent and aspiration",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Words are generally accented on their first syllable."
+      },
+      {
+       "type": "text",
+       "text": "Accented syllables may be aspirated. Aspiration consists of the devoicing of vowels and of any following liquid (*l, r*) or nasal (*m, n, ng*) consonants or semivowels (*i, u*)."
+      },
+      {
+       "type": "text",
+       "text": "Aspiration is indicated in writing by the letter **h** at the end of the aspirated syllable. For example:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "unaspirated syllable",
+         "aspirated syllable",
+         "example",
+         "meaning"
+        ],
+        [
+         "a",
+         "ah",
+         "***ah*kia**",
+         "*when*"
+        ],
+        [
+         "li",
+         "lih",
+         "***lih***",
+         "*green sea turtle* (cf. **li** *water*)"
+        ],
+        [
+         "wa",
+         "wah",
+         "***wah*ma**",
+         "*young man*"
+        ],
+        [
+         "lai",
+         "laih",
+         "***laih***",
+         "*far*"
+        ],
+        [
+         "yau",
+         "yauh",
+         "***yauh*ka**",
+         "*tomorrow*"
+        ],
+        [
+         "dan",
+         "danh",
+         "***danh***",
+         "*completely*"
+        ],
+        [
+         "yum",
+         "yumh",
+         "***yumh*pa**",
+         "*three*"
+        ],
+        [
+         "bang",
+         "bangh",
+         "***bangh*waia**",
+         "plural auxiliary"
+        ],
+        [
+         "wal",
+         "walh",
+         "***walh*wal**",
+         "*four*"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "In written Miskito we find a degree of variation regarding the indication of aspiration, and pairs such as **dara** or **dahra** *report*, **lupia** or **luhpia** *small*, **karna** or **karhna** *strong, tough*. In some instances aspiration may also have a grammatical function: for example, the monosyllabic participles in *-i* of some verbs may be aspirated in some cases, e.g. **bri** or **brih** *having*, **wi** or **wih** *going*. Compare also **wal** *two*, **walhwal** *four*."
+      }
+     ]
+    },
+    {
+     "id": "reading-practice",
+     "heading": "Reading practice",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Try reading the following text out loud for practice. For the meaning of the text see the end of Lesson 10."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**MISKITU YUMHPA** **Wahma wâl wark plikaia want kan, bara witin nani utla wina taki banghwan. Naha wahmika nani ba plun bri banghwras kan. Wahma kum lalah yumhpa baman bri kan. Wahma wala ba sin lalah yumhpa bri kan.** **Wahma wâl na yabal ra dama kum kaiki banghwan, bara witin wal aisi banghwan.** **\"Anira auma ki?\" wi banghwan.** **\"Yang wark plikisna\" win.** **\"Yang nani sin wark plikisna. Man wal wi banghwaisna.\"**"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "vocab": [],
+   "review": [],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Pronunciation",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Pronunciation&oldid=4662201",
+    "revid": 4662201,
+    "timestamp": "2026-08-19T21:00:52Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-1",
+   "number": 1,
+   "title": "Nini Mary sa",
+   "titleEn": "My name is Mary",
+   "sections": [
+    {
+     "id": "is",
+     "heading": "*Is*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Jan tara **sa**.",
+         "John **is** big."
+        ],
+        [
+         "Luis sirpi **sa**.",
+         "Luis **is** small."
+        ],
+        [
+         "Witin Pedro **sa**.",
+         "He **is** Pedro."
+        ],
+        [
+         "Witin Susan **sa**.",
+         "She **is** Susan."
+        ],
+        [
+         "Witin tiara (female) **sa**.",
+         "She **is** young."
+        ],
+        [
+         "Witin umpira **sa**",
+         "She/He **is** poor."
+        ],
+        [
+         "Nini Mary **sa**.",
+         "My name **is** Mary."
+        ],
+        [
+         "Tuktiki sirpi **sa**.",
+         "My child **is** small."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "*Make a list of the words in these sentences and try to learn their meanings.*",
+        "*Hide the meanings of the model sentences and try to remember what they mean.*",
+        "*What do the following mean?*"
+       ],
+       "items": [
+        {
+         "prompt": "Witin sirpi sa.",
+         "answer": "She/He is small."
+        },
+        {
+         "prompt": "Tuktiki tiara sa.",
+         "answer": "My child is young."
+        },
+        {
+         "prompt": "Nini Jan sa.",
+         "answer": "My name is John."
+        },
+        {
+         "prompt": "Pedro umpira sa.",
+         "answer": "Pedro is poor."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The verb usually comes at the end of a Miskito sentence. The first verb form you will learn is **sa** *is*. The subject often comes first in the sentence."
+      },
+      {
+       "type": "note",
+       "text": "Notice that Miskito grammar makes no gender distinctions. Both *she* and *he* are expressed by the same Miskito pronoun, **witin**."
+      },
+      {
+       "type": "note",
+       "text": "Notice that **nini** and **tuktiki** both mean *my...* (something), and both end in **-i**."
+      }
+     ]
+    },
+    {
+     "id": "this-and-that",
+     "heading": "*This* and *that*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Naha** Jan sa.",
+         "**This** is John."
+        ],
+        [
+         "**Naha** tuktiki sa.",
+         "**This** is my child."
+        ],
+        [
+         "**Baha** Lucia sa.",
+         "**That** is Lucia."
+        ],
+        [
+         "**Baha** yaptiki sa.",
+         "**That** is my mother."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "What do these sentences mean?"
+       ],
+       "items": [
+        {
+         "prompt": "Naha sirpi sa.",
+         "answer": "This is small."
+        },
+        {
+         "prompt": "Baha nini sa.",
+         "answer": "That is my name."
+        },
+        {
+         "prompt": "Naha yaptiki sa.",
+         "answer": "This is my mother."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The demonstrative pronouns are **naha** *this* and **baha** *that*."
+      }
+     ]
+    },
+    {
+     "id": "the",
+     "heading": "*The*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Mairin **ba** tiara sa.",
+         "**The** woman is young."
+        ],
+        [
+         "Waitna **ba** sin tiara sa.",
+         "**The** man is young too."
+        ],
+        [
+         "Buk **ba** tara sa.",
+         "**The** book is big."
+        ],
+        [
+         "Buk **na** sirpi sa.",
+         "**This** book is small."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "What do these sentences mean?"
+       ],
+       "items": [
+        {
+         "prompt": "Waitna ba umpira sa.",
+         "answer": "The man is poor."
+        },
+        {
+         "prompt": "Mairin ba sin umpira sa.",
+         "answer": "The woman is poor too."
+        },
+        {
+         "prompt": "Mairin na yaptiki sa.",
+         "answer": "This woman is my mother."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The general definite article (\"the\") is **ba**. The article follows the noun."
+      },
+      {
+       "type": "comment",
+       "text": "There is another article **na** which denotes something near the speaker, and so is translated by \"this\"."
+      },
+      {
+       "type": "note",
+       "text": "Notice the parallellism between the demonstrative pronouns **naha, baha** and the articles **na, ba**!"
+      }
+     ]
+    },
+    {
+     "id": "a",
+     "heading": "*A*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Susan mairin **kum** sa.",
+         "Susan is **a** woman."
+        ],
+        [
+         "Yaptiki sin mairin **kum** sa.",
+         "My mother is **a** woman too."
+        ],
+        [
+         "Aisiki waitna **kum** sa.",
+         "My father is **a** man."
+        ],
+        [
+         "Naha buk **kum** sa.",
+         "This is **a** book."
+        ],
+        [
+         "Yul na daiwan **kum** sa.",
+         "This dog is **an** animal."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "What do these sentences mean?"
+       ],
+       "items": [
+        {
+         "prompt": "Pedro waitna kum sa.",
+         "answer": "Pedro is a man."
+        },
+        {
+         "prompt": "Naha yul kum sa.",
+         "answer": "This is a dog."
+        },
+        {
+         "prompt": "Baha daiwan kum sa.",
+         "answer": "That is an animal."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The indefinite definite article (\"a\" or \"an\") is **kum**. This article follows the noun too."
+      },
+      {
+       "type": "note",
+       "text": "**Kum** is also the number \"one\"."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "aisiki",
+     "pos": "",
+     "gloss": "my father",
+     "note": null,
+     "section": "a"
+    },
+    {
+     "term": "ba",
+     "pos": "det",
+     "gloss": "the",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "baha",
+     "pos": "pron",
+     "gloss": "that",
+     "note": null,
+     "section": "this-and-that"
+    },
+    {
+     "term": "buk",
+     "pos": "n",
+     "gloss": "book",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "daiwan",
+     "pos": "n",
+     "gloss": "animal",
+     "note": null,
+     "section": "a"
+    },
+    {
+     "term": "kum",
+     "pos": "det",
+     "gloss": "a, an",
+     "note": null,
+     "section": "a"
+    },
+    {
+     "term": "mairin",
+     "pos": "n",
+     "gloss": "woman",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "na",
+     "pos": "det",
+     "gloss": "this",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "naha",
+     "pos": "pron",
+     "gloss": "this",
+     "note": null,
+     "section": "this-and-that"
+    },
+    {
+     "term": "nini",
+     "pos": "",
+     "gloss": "my name",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "sa",
+     "pos": "",
+     "gloss": "is",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "sin",
+     "pos": "",
+     "gloss": "too, also",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "sirpi",
+     "pos": "adj",
+     "gloss": "small",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "tara",
+     "pos": "adj",
+     "gloss": "big",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "tiara",
+     "pos": "adj",
+     "gloss": "young",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "tuktiki",
+     "pos": "",
+     "gloss": "my child",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "umpira",
+     "pos": "adj",
+     "gloss": "poor",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "waitna",
+     "pos": "n",
+     "gloss": "man",
+     "note": null,
+     "section": "the"
+    },
+    {
+     "term": "witin",
+     "pos": "pron",
+     "gloss": "she, he",
+     "note": null,
+     "section": "is"
+    },
+    {
+     "term": "yaptiki",
+     "pos": "",
+     "gloss": "my mother",
+     "note": null,
+     "section": "this-and-that"
+    },
+    {
+     "term": "yul",
+     "pos": "n",
+     "gloss": "dog",
+     "note": null,
+     "section": "a"
+    }
+   ],
+   "review": [
+    {
+     "english": "My name is John.",
+     "target": "Nini Jan sa."
+    },
+    {
+     "english": "My father is big.",
+     "target": "Aisiki tara sa."
+    },
+    {
+     "english": "He is young.",
+     "target": "Witin tiara sa."
+    },
+    {
+     "english": "My mother is young too.",
+     "target": "Yaptiki sin tiara sa."
+    },
+    {
+     "english": "That is my child.",
+     "target": "Baha tuktiki sa."
+    },
+    {
+     "english": "This is a book.",
+     "target": "Naha buk kum sa."
+    },
+    {
+     "english": "The woman is my mother.",
+     "target": "Mairin ba yaptiki sa."
+    },
+    {
+     "english": "The man is my father.",
+     "target": "Waitna ba aisiki sa."
+    },
+    {
+     "english": "My father is a man.",
+     "target": "Aisiki waitna kum sa."
+    },
+    {
+     "english": "This animal is a dog.",
+     "target": "Daiwan na yul kum sa."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 1",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_1&oldid=4678503",
+    "revid": 4678503,
+    "timestamp": "2026-10-27T15:46:43Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-2",
+   "number": 2,
+   "title": "Buk ba tibil ra sa",
+   "titleEn": "The book is on the table",
+   "sections": [
+    {
+     "id": "in-on-and-at",
+     "heading": "*In, on* and *at*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "John rum **ra** sa.",
+         "John is **in** the room."
+        ],
+        [
+         "Aisiki utla **ra** sa.",
+         "My father is **in** the house."
+        ],
+        [
+         "Buk ba tibil **ra** sa.",
+         "The book is **on** the table."
+        ],
+        [
+         "Yul ba tasba **ra** sa.",
+         "The dog is **on** the ground."
+        ],
+        [
+         "Yaptiki windar **ra** sa.",
+         "My mother is **at** the window."
+        ],
+        [
+         "Mairin ba dur **ra** sa.",
+         "The woman is **at** the door."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Combine the two nouns to form a sentence, then say what it means. E.g. Mary / rum -> Mary rum ra sa. (Mary is in the room.)"
+       ],
+       "items": [
+        {
+         "prompt": "Pedro / utla",
+         "answer": "Pedro utla ra sa. (Pedro is in the house.)"
+        },
+        {
+         "prompt": "tibil / rum",
+         "answer": "Tibil ba rum ra sa. (The table is in the room.)"
+        },
+        {
+         "prompt": "yul / utla",
+         "answer": "Yul ba utla ra sa. (The dog is in the house.)"
+        },
+        {
+         "prompt": "waitna / dur",
+         "answer": "Waitna ba dur ra sa. (The man is at the door.)"
+        },
+        {
+         "prompt": "buk / tasba",
+         "answer": "Buk ba tasba ra sa. (The book is on the ground.)"
+        },
+        {
+         "prompt": "Lucia / windar",
+         "answer": "Lucia windar ra sa. (Lucia is at the window.)"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The very common word **ra** is equivalent to several English prepositions, including *in, on* and *at*. But it is not placed before but *after* the word it goes with, e.g. **rum ra** *in the room*."
+      },
+      {
+       "type": "note",
+       "text": "Because of its position, such a word is not called a *pre*position but a \"*post*position\"."
+      },
+      {
+       "type": "note",
+       "text": "Sometimes people write **ra** attached to the preceding word, e.g. **tibil ra** or **tibilra** *on the table*."
+      }
+     ]
+    },
+    {
+     "id": "plural-nouns",
+     "heading": "Plural nouns",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Buk ba tibil ra sa.",
+         "The book is on the table."
+        ],
+        [
+         "Buk **nani** ba tibil ra sa.",
+         "The **books** are on the table."
+        ],
+        [
+         "Mairin na umpira sa.",
+         "This woman is poor."
+        ],
+        [
+         "Mairin **nani** na umpira sa.",
+         "**These women** are poor."
+        ],
+        [
+         "Yul **nani** ba utla ra sa.",
+         "The **dogs** are in the house."
+        ],
+        [
+         "Yul nani ba utla **nani** ra sa.",
+         "The dogs are in the **houses**."
+        ],
+        [
+         "Yul ba daiwan sa.",
+         "The dog is an animal."
+        ],
+        [
+         "Yul **nani** ba daiwan **nani** sa.",
+         "**Dogs** are **animals**."
+        ],
+        [
+         "Waitna na miriki sa.",
+         "This man is an American."
+        ],
+        [
+         "Waitna **nani** na miriki **nani** sa.",
+         "**These men** are **Americans**."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Translate, then put **nani** after the word in italics and translate again."
+       ],
+       "items": [
+        {
+         "prompt": "*Tibil* ba rum ra sa.",
+         "answer": "(The table is in the room.) Tibil nani ba rum ra sa. (The tables are in the room.)"
+        },
+        {
+         "prompt": "Tibil nani ba *rum* ra sa.",
+         "answer": "(The tables are in the room.) Tibil nani ba rum nani ra sa. (The tables are in the rooms.)"
+        },
+        {
+         "prompt": "*Tuktiki* ba *miriki* sa.",
+         "answer": "(My child is an American.) Tuktiki nani ba miriki nani sa. (My children are Americans.)"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**Nani** placed after a noun makes it plural: **buk** *book*, **buk nani** *books*."
+      },
+      {
+       "type": "comment",
+       "text": "Other words stay the same as in the singular, e.g. **na** can mean either \"this\" or \"these\" (**mairin na** *this woman*, **mairin nani na** *these women*) and **sa** means either \"is\" or \"are\" (**Buk ba ... sa** *The book is...* vs. **Buk nani ba ... sa** *The books are...*)."
+      }
+     ]
+    },
+    {
+     "id": "we-they-these-and-those",
+     "heading": "*We, they, these* and *those*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Yawan** wahma bara tiara sa!",
+         "**We** are young!"
+        ],
+        [
+         "**Yawan** rum ra sa.",
+         "**We are in the room.**"
+        ],
+        [
+         "Witin umpira sa.",
+         "She/he is poor."
+        ],
+        [
+         "**Witin nani** umpira sa.",
+         "**They** are poor."
+        ],
+        [
+         "Naha ba miriki sa.",
+         "This is an American."
+        ],
+        [
+         "**Naha nani** ba miriki sa.",
+         "**These** are Americans."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Translate:"
+       ],
+       "items": [
+        {
+         "prompt": "Witin utla ra sa.",
+         "answer": "She/He is in the house."
+        },
+        {
+         "prompt": "Witin nani rum ra sa.",
+         "answer": "They are in the room."
+        },
+        {
+         "prompt": "Baha nani ba tuktiki nani sa.",
+         "answer": "Those are my children."
+        },
+        {
+         "prompt": "Yawan miriki nani sa.",
+         "answer": "We are Americans."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The only intrinsically plural pronoun in Miskito is **yawan** meaning *we (inclusive)*, i.e. *we* in the sense of *you and me*, *we INCLUDING YOU*."
+      },
+      {
+       "type": "note",
+       "text": "With **yawan** the verb form stays the same as for the third person, so **Yawan ... sa** *We are...*."
+      },
+      {
+       "type": "comment",
+       "text": "To say \"they\", on the other hand, we must put **nani** after the third person pronoun **witin**."
+      },
+      {
+       "type": "comment",
+       "text": "Other pronouns, such as **naha** and **baha**, are also pluralised by postposing **nani**."
+      },
+      {
+       "type": "note",
+       "text": "The use of the definite article **ba** does not always correspond to that of \"the\" in English. Thus in Miskito we can say **naha ba** (literally \"the this\")."
+      }
+     ]
+    },
+    {
+     "id": "isnt-arent",
+     "heading": "*Isn't/aren't*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Buk na tara **apia sa**.",
+         "This book **is not** big."
+        ],
+        [
+         "Nini Pedro **apia sa**.",
+         "My name **is not** Pedro."
+        ],
+        [
+         "Naha John **apia sa**.",
+         "This **is not** John."
+        ],
+        [
+         "Buk nani ba tibil ra **apia sa**.",
+         "The books **are not** on the table."
+        ],
+        [
+         "Tibil ba utla kum ra **apia sa**.",
+         "The table **is not** in a house."
+        ],
+        [
+         "Yawan miriki nani **apia sa**.",
+         "We **are not** Americans."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Translate these sentences, then make them negative and translate again."
+       ],
+       "items": [
+        {
+         "prompt": "*Tibil* ba rum ra sa.",
+         "answer": "(The table is in the room.) Tibil ba rum ra apia sa. (The table is not in the room.)"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The negative of **sa** *is, are* is **apia sa** *is not* or *isn't*, *are not* or *aren't*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "apia",
+     "pos": "",
+     "gloss": "not",
+     "note": null,
+     "section": "isnt-arent"
+    },
+    {
+     "term": "dur",
+     "pos": "n",
+     "gloss": "door",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "Miriki",
+     "pos": "n",
+     "gloss": "American (from the US)",
+     "note": null,
+     "section": "plural-nouns"
+    },
+    {
+     "term": "nani",
+     "pos": "",
+     "gloss": "plural marker",
+     "note": null,
+     "section": "plural-nouns"
+    },
+    {
+     "term": "ra",
+     "pos": "post",
+     "gloss": "in, on, at",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "rum",
+     "pos": "n",
+     "gloss": "room",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "tasba",
+     "pos": "n",
+     "gloss": "ground, floor",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "tibil",
+     "pos": "n",
+     "gloss": "table",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "utla",
+     "pos": "n",
+     "gloss": "house",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "windar",
+     "pos": "n",
+     "gloss": "window",
+     "note": null,
+     "section": "in-on-and-at"
+    },
+    {
+     "term": "yawan",
+     "pos": "pron",
+     "gloss": "we (inclusive)",
+     "note": null,
+     "section": "we-they-these-and-those"
+    }
+   ],
+   "review": [
+    {
+     "english": "My children are not in the room.",
+     "target": "Tuktiki nani (ba) rum ra apia sa."
+    },
+    {
+     "english": "The dog is in the door.",
+     "target": "Yul ba dur ra sa."
+    },
+    {
+     "english": "The books are on the floor.",
+     "target": "Buk nani ba tasba ra sa."
+    },
+    {
+     "english": "They are not on the table.",
+     "target": "Witin nani (ba) tibil ra apia sa."
+    },
+    {
+     "english": "These Americans are in the house.",
+     "target": "Miriki nani na utla ra sa."
+    },
+    {
+     "english": "Those are not Americans.",
+     "target": "Baha nani miriki nani apia sa."
+    },
+    {
+     "english": "She is not young.",
+     "target": "Witin tiara apia sa."
+    },
+    {
+     "english": "We are in the room; they are at the door.",
+     "target": "Yawan ba rum ra sa; witin nani ba dur ra sa."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 2",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_2&oldid=4662184",
+    "revid": 4662184,
+    "timestamp": "2026-08-19T20:30:10Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-3",
+   "number": 3,
+   "title": "Tawan ra sap kum bara sa ki?",
+   "titleEn": "Is there a shop in the village?",
+   "sections": [
+    {
+     "id": "there-is-are",
+     "heading": "*There is/are*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Tibil ra buk kum **bara sa**.",
+         "**There is** a book on the table."
+        ],
+        [
+         "Tawan ra sap kum **bara sa**.",
+         "**There is** a shop in the village."
+        ],
+        [
+         "Tasba ra mangu kum **bara sa**.",
+         "**There is** a mango on the ground."
+        ],
+        [
+         "Tibil ra buk kum kum **bara sa**.",
+         "**There are** some books on the table."
+        ],
+        [
+         "Sap ra mairin kum kum **bara sa**.",
+         "**There are** some women in the shop."
+        ],
+        [
+         "Yabal ra walpa kum kum **bara sa**.",
+         "**There are** some stones on the path."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Given the cue A / B, say that there is an 'A' in/on the B. Then say that there are some 'As' in/on the 'B'."
+       ],
+       "items": [
+        {
+         "prompt": "buk / tibil",
+         "answer": "Tibil ra buk kum bara sa. Tibil ra buk kum kum bara sa."
+        },
+        {
+         "prompt": "mangu / sap",
+         "answer": "Sap ra mangu kum bara sa. Sap ra mangu kum kum bara sa."
+        },
+        {
+         "prompt": "tibil / utla",
+         "answer": "Utla ra tibil kum bara sa. Utla ra tibil kum kum bara sa."
+        },
+        {
+         "prompt": "yabal / tawan",
+         "answer": "Tawan ra yabal kum bara sa. Tawan ra yabal kum kum bara sa."
+        },
+        {
+         "prompt": "windar / rum",
+         "answer": "Rum ra windar kum bara sa. Rum ra windar kum kum bara sa."
+        },
+        {
+         "prompt": "daiwan / yabal",
+         "answer": "Yabal ra daiwan kum bara sa. Yabal ra daiwan kum kum bara sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The phrase **... bara sa** means \"there is ...\" or \"there are ...\"."
+      },
+      {
+       "type": "note",
+       "text": "You already know that **sa** is \"is\" or \"are\". **Bara** means \"there\"."
+      },
+      {
+       "type": "comment",
+       "text": "You learnt in Lesson 1 that **kum** is \"one\" or \"a(n)\", e.g. **buk kum** *a book* or *one book*. The plural of **kum** is not formed with **nani**, but by repeating the word: **kum kum** *some*, e.g. **buk kum kum** *some books*."
+      },
+      {
+       "type": "comment",
+       "text": "Notice the word order in the above sentences: **Tibil ra buk kum bara sa** literally is \"On the table a book there is.\""
+      }
+     ]
+    },
+    {
+     "id": "questions",
+     "heading": "Questions",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Waitna na umpira sa **ki**?",
+         "Is this man poor?"
+        ],
+        [
+         "— **Au**, witin umpira sa.",
+         "— **Yes**, he is poor."
+        ],
+        [
+         "Baha daiwan kum sa **ki**?",
+         "Is that an animal?"
+        ],
+        [
+         "— **Apia**, daiwan kum apia sa.",
+         "— **No**, it is not an animal."
+        ],
+        [
+         "Yul nani ba yabal ra sa **ki**?",
+         "Are the dogs in the road?"
+        ],
+        [
+         "Tawan ra sap kum bara sa **ki**?",
+         "Is there a shop in the village?"
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer these questions with full sentences."
+       ],
+       "items": [
+        {
+         "prompt": "Tawan ra sap kum bara sa ki? (au)",
+         "answer": "Au, tawan ra sap kum bara sa."
+        },
+        {
+         "prompt": "Yul ba daiwan kum sa ki? (au)",
+         "answer": "Au, yul ba daiwan kum sa."
+        },
+        {
+         "prompt": "Yul nani ba yabal ra sa ki? (apia)",
+         "answer": "Apia, yul nani ba yabal ra apia sa."
+        },
+        {
+         "prompt": "Maria umpira sa ki? (apia)",
+         "answer": "Apia, Maria umpira apia sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The verb usually comes at the end of a Miskito sentence, but a word that can come after the verb is **ki**. This turns a statement into a question."
+      },
+      {
+       "type": "comment",
+       "text": "The words for \"yes\" and \"no\" are **au** and **apia**."
+      }
+     ]
+    },
+    {
+     "id": "who-what-and-where",
+     "heading": "*Who, what* and *where*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Mairin na **ya** sa (ki)?",
+         "**Who** is this woman?"
+        ],
+        [
+         "**Ya** utla ra sa?",
+         "**Who** is in the house?"
+        ],
+        [
+         "Tibil ra **dia** sa (ki)?",
+         "**What** is on the table?"
+        ],
+        [
+         "Daiwan nani na **dia** sa?",
+         "**What** are these animals?"
+        ],
+        [
+         "Sap ba **anira** sa (ki)?",
+         "**Where** is the shop?"
+        ],
+        [
+         "Mangu nani ba **anira** sa?",
+         "**Where** are the mangoes?"
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer the questions with full sentences:"
+       ],
+       "items": [
+        {
+         "prompt": "Mairin na ya sa ki? (Susan)",
+         "answer": "Mairin na Susan sa."
+        },
+        {
+         "prompt": "Baha ya sa? (yaptiki)",
+         "answer": "Baha yaptiki sa."
+        },
+        {
+         "prompt": "Naha dia sa ki? (walpa kum)",
+         "answer": "Naha walpa kum sa."
+        },
+        {
+         "prompt": "Miguel anira sa ki? (tawan ra)",
+         "answer": "Miguel tawan ra sa."
+        },
+        {
+         "prompt": "Mangu nani ba anira sa? (sap ra)",
+         "answer": "Mangu nani ba sap ra sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Some important question words:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**ya**",
+         "*who*"
+        ],
+        [
+         "**dia**",
+         "*what*"
+        ],
+        [
+         "**anira**",
+         "*where*"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "**Ya** has a long *a*: **yâ**."
+      },
+      {
+       "type": "note",
+       "text": "Notice that **anira** *where* and **bara** *there* both end in **-ra**. This is actually the postposition **ra**."
+      },
+      {
+       "type": "comment",
+       "text": "In questions formed with question words, the **ki** particle is optional."
+      }
+     ]
+    },
+    {
+     "id": "your",
+     "heading": "*Your*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Yaptikam** anira sa?",
+         "Where is **your mother?**"
+        ],
+        [
+         "— Yaptiki tawan ra sa.",
+         "— My mother is in the village."
+        ],
+        [
+         "Naha ba **tuktikam** sa ki?",
+         "Is this **your child**?"
+        ],
+        [
+         "— Apia, naha ba tuktiki apia sa.",
+         "— No, this is not my child."
+        ],
+        [
+         "**Aisikam** tara sa ki?",
+         "Is **your father** big?"
+        ],
+        [
+         "— Au, aisiki tara pali sa.",
+         "— Yes, my father is very big."
+        ],
+        [
+         "**Ninam** Miguel sa ki?",
+         "Is **your name** Miguel?"
+        ],
+        [
+         "— Au, nini Miguel (sa).",
+         "— Yes, my name is Miguel."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer these questions using the words given:"
+       ],
+       "items": [
+        {
+         "prompt": "Ninam Paula sa ki? (au)",
+         "answer": "Au, nini Paula (sa)."
+        },
+        {
+         "prompt": "Witin aisikam sa ki? (au)",
+         "answer": "Au, witin aisiki (sa)."
+        },
+        {
+         "prompt": "Tuktikam anira sa ki? (utla)",
+         "answer": "Tuktiki utla ra sa."
+        },
+        {
+         "prompt": "Yaptikam sin utla ra sa ki? (apia)",
+         "answer": "Apia, yaptiki utla ra apia sa./Apia, yaptiki tawan ra sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "We have already seen that some words ending in **-i** mean \"my (something)\". When such words end in **-m**, they mean \"your (something)\"."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "nin**i**",
+         "***my** name*",
+         "**→**",
+         "nina**m**",
+         "***your** name*"
+        ],
+        [
+         "tuktik**i**",
+         "***my** child*",
+         "**→**",
+         "tuktika**m**",
+         "***your** child*"
+        ],
+        [
+         "aisik**i**",
+         "***my** father*",
+         "**→**",
+         "aisika**m**",
+         "***your** father*"
+        ],
+        [
+         "yaptik**i**",
+         "***my** mother*",
+         "**→**",
+         "yaptika**m**",
+         "***your** mother*"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Since you have not learnt all the rules for forming such possessive forms, do not try to form them yourself yet but just learn the ones you have seen."
+      },
+      {
+       "type": "note",
+       "text": "\"Very\" is **pali** placed *after* the adjective if modifies, e.g. **tara pali** *very big*."
+      },
+      {
+       "type": "note",
+       "text": "When **sa** simply expresses an equation of identity or a quality, it may be omitted, as in **Nini Miguel** or **Nini Miguel sa** *My name is Miguel*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "aisikam",
+     "pos": "",
+     "gloss": "your father",
+     "note": null,
+     "section": "your"
+    },
+    {
+     "term": "anira",
+     "pos": "int adv",
+     "gloss": "where",
+     "note": null,
+     "section": "who-what-and-where"
+    },
+    {
+     "term": "apia",
+     "pos": "",
+     "gloss": "no",
+     "note": null,
+     "section": "questions"
+    },
+    {
+     "term": "au",
+     "pos": "",
+     "gloss": "yes",
+     "note": null,
+     "section": "questions"
+    },
+    {
+     "term": "bara sa",
+     "pos": "",
+     "gloss": "there is, there are",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "dia",
+     "pos": "int pron",
+     "gloss": "what",
+     "note": null,
+     "section": "who-what-and-where"
+    },
+    {
+     "term": "ki",
+     "pos": "question particle",
+     "gloss": "",
+     "note": null,
+     "section": "questions"
+    },
+    {
+     "term": "kum kum",
+     "pos": "det",
+     "gloss": "some, a few",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "mangu",
+     "pos": "n",
+     "gloss": "mango",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "ninam",
+     "pos": "",
+     "gloss": "your name",
+     "note": null,
+     "section": "your"
+    },
+    {
+     "term": "pali",
+     "pos": "",
+     "gloss": "very",
+     "note": null,
+     "section": "your"
+    },
+    {
+     "term": "sap (shap)",
+     "pos": "n",
+     "gloss": "shop, store",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "tawan",
+     "pos": "n",
+     "gloss": "village",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "tuktikam",
+     "pos": "",
+     "gloss": "your child",
+     "note": null,
+     "section": "your"
+    },
+    {
+     "term": "walpa",
+     "pos": "n",
+     "gloss": "stone",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "ya",
+     "pos": "int pron",
+     "gloss": "who",
+     "note": null,
+     "section": "who-what-and-where"
+    },
+    {
+     "term": "yabal",
+     "pos": "n",
+     "gloss": "path, road",
+     "note": null,
+     "section": "there-is-are"
+    },
+    {
+     "term": "yaptikam",
+     "pos": "",
+     "gloss": "your mother",
+     "note": null,
+     "section": "your"
+    }
+   ],
+   "review": [
+    {
+     "english": "There are mangoes on the table.",
+     "target": "Tibil ra mangu kum kum bara sa."
+    },
+    {
+     "english": "There is a book too.",
+     "target": "Buk kum sin bara sa."
+    },
+    {
+     "english": "Are the mangoes big?",
+     "target": "Mangu nani ba tara sa ki?"
+    },
+    {
+     "english": "No, they are very small.",
+     "target": "Apia, (witin nani) sirpi pali sa."
+    },
+    {
+     "english": "Who is in the room?",
+     "target": "Ya rum ra sa ki?"
+    },
+    {
+     "english": "A man.",
+     "target": "Waitna kum."
+    },
+    {
+     "english": "Is he my father?",
+     "target": "Witin ba aisiki sa ki?"
+    },
+    {
+     "english": "No, he is not your father.",
+     "target": "Apia, aisikam apia sa."
+    },
+    {
+     "english": "Where is my mother?",
+     "target": "Yaptiki anira sa ki?"
+    },
+    {
+     "english": "Your mother is in the village.",
+     "target": "Yaptikam tawan ra sa."
+    },
+    {
+     "english": "Is your name Pedro?",
+     "target": "Ninam Pedro sa ki?"
+    },
+    {
+     "english": "Yes, my name is Pedro.",
+     "target": "Au, nini Pedro."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 3",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_3&oldid=4662185",
+    "revid": 4662185,
+    "timestamp": "2026-08-19T20:32:05Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-4",
+   "number": 4,
+   "title": "Yaptiki ba Miskitu aisisa",
+   "titleEn": "My mother speaks Miskito",
+   "sections": [
+    {
+     "id": "the-isa-form",
+     "heading": "The **-isa** form",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "— Yaptikam ba Miskitu **aisisa** ki?",
+         "— **Does** your mother **speak** Miskito?"
+        ],
+        [
+         "— Au. Yaptiki ba Miskitu **aisisa**.",
+         "— Yes. My mother **speaks** Miskito."
+        ],
+        [
+         "Tuktiki nani ba sin Miskitu **aisisa**.",
+         "My children **speak** Miskito too."
+        ],
+        [
+         "— Nanara tuktikam nani ba dia **daukisa**?",
+         "— What **are** your children **doing** now?"
+        ],
+        [
+         "— Nanara witin nani **pulisa**.",
+         "— They **are playing** now."
+        ],
+        [
+         "— Yaptikam ba dia **daukisa**?",
+         "— What **is** your mother **doing**?"
+        ],
+        [
+         "— Witin plun **piakisa**.",
+         "— She **is cooking** food."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Translate into English:"
+       ],
+       "items": [
+        {
+         "prompt": "Tuktiki ba utla ra pulisa.",
+         "answer": "My child is playing in the house."
+        },
+        {
+         "prompt": "Mary Miskitu aisisa.",
+         "answer": "Mary speaks Miskito."
+        },
+        {
+         "prompt": "Miguel plun piakisa.",
+         "answer": "Miguel is cooking food."
+        },
+        {
+         "prompt": "Mairin nani ba nanara dia daukisa?",
+         "answer": "What are the women doing now?"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Notice that these present tense forms all end in the letters **-isa**. They can each have various English translations depending on the context."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "ais**isa**",
+         "*speaks* / *is speaking* / *speak* / *are speaking*"
+        ],
+        [
+         "dauk**isa**",
+         "*does, makes* (etc.)"
+        ],
+        [
+         "piak**isa**",
+         "*cooks* (etc.)"
+        ],
+        [
+         "pul**isa**",
+         "*plays* (etc.)"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "You may be interested to know that the **-sa** at the end of these forms is actually the **sa** you already know (\"is, are\"). The remaining part of each verb is its \"*i*-form\", a sort of participle, which we can think of being equivalent to the English \"-ing\" form. According to this analysis, **pulisa** comes from **puli sa**, i.e. \"is/are + playing\". The *i*-form is the stem of the verb (**dauk-, pul-** etc.) plus the ending **-i**."
+      }
+     ]
+    },
+    {
+     "id": "the-ras-form",
+     "heading": "The **-ras** form",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Aisikam ba Miskitu aisisa ki?",
+         "Does your father speak Miskito?"
+        ],
+        [
+         "— Apia. Aisiki ba Miskitu **aisaras**.",
+         "— No. My father **does not speak** Miskito."
+        ],
+        [
+         "Waitna ba dia plikisa?",
+         "What is the man looking for?"
+        ],
+        [
+         "— Witin diara **plikras**.",
+         "— He **isn't looking for** anything."
+        ],
+        [
+         "Tuktan na dia muni inisa?",
+         "Why is this child crying?"
+        ],
+        [
+         "— Nanara witin **inras**.",
+         "— He **isn't crying** now."
+        ],
+        [
+         "Tuktan nani sut pulisa.",
+         "All the children are playing."
+        ],
+        [
+         "— Tuktikam ba dia muni **pulras**?",
+         "— Why **isn't** your child playing?"
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Make these sentences negative:"
+       ],
+       "items": [
+        {
+         "prompt": "Tuktiki ba utla ra pulisa.",
+         "answer": "Tuktiki ba utla ra pulras."
+        },
+        {
+         "prompt": "Mary Miskitu aisisa.",
+         "answer": "Mary Miskitu aisaras."
+        },
+        {
+         "prompt": "Miguel plun piakisa.",
+         "answer": "Miguel plun piakras."
+        },
+        {
+         "prompt": "Yaptiki buk ba plikisa.",
+         "answer": "Yaptiki buk ba plikras."
+        },
+        {
+         "prompt": "Mairin nani sut naha daukisa.",
+         "answer": "Mairin nani sut naha daukras."
+        },
+        {
+         "prompt": "Yawan (*we*) inisa.",
+         "answer": "Yawan inras."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Most verb forms cannot be negated by placing **apia** in front of them as with **sa**. To make the verb negative, remove the **-isa** ending and put **-ras** in its place."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "aisa**ras**",
+         "*doesn't speak* / *isn't speaking* / *don't speak* / *aren't speaking*"
+        ],
+        [
+         "in**ras**",
+         "*doesn't cry* (etc.)"
+        ],
+        [
+         "plik**ras**",
+         "*doesn't look for* (etc.)"
+        ],
+        [
+         "pul**ras**",
+         "*doesn't play* (etc.)"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Notice that **ais*a*ras** is an exception. This verb's stem is really **aisa-**, but the **-a-** has dropped away in the positive form **aisisa**."
+      },
+      {
+       "type": "note",
+       "text": "The **-ras** form is actually a sort of negative participle: **aisaras, inras** etc. mean something like \"not speaking\", \"not crying\" and so on. They can be followed by **sa** to make the full form **aisaras sa** \"is not speaking\" etc., but it is very common to omit **sa** here."
+      },
+      {
+       "type": "text",
+       "text": "More notes:"
+      },
+      {
+       "type": "note",
+       "text": "**Witin diara plikras**: **diara** means \"thing\", but in negative sentences is used for \"anything, nothing\"."
+      },
+      {
+       "type": "note",
+       "text": "**Tuktan** is \"child\" when no possession is expressed (compare **tuktika, tuktikam** *my/your child*)."
+      },
+      {
+       "type": "note",
+       "text": "**Sut** *all* follows the noun it refers to: **tuktan nani sut** *all (the) children*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "aisisa ~ aisaras",
+     "pos": "",
+     "gloss": "speaks ~ doesn't speak",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "daukisa ~ daukras",
+     "pos": "",
+     "gloss": "makes/does ~ doesn't make/do",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "dia muni",
+     "pos": "",
+     "gloss": "why",
+     "note": null,
+     "section": "the-ras-form"
+    },
+    {
+     "term": "diara",
+     "pos": "n/pron",
+     "gloss": "thing, anything",
+     "note": null,
+     "section": "the-ras-form"
+    },
+    {
+     "term": "inisa ~ inras",
+     "pos": "",
+     "gloss": "cries ~ doesn't cry",
+     "note": null,
+     "section": "the-ras-form"
+    },
+    {
+     "term": "Miskitu",
+     "pos": "n.",
+     "gloss": "Miskito",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "nanara",
+     "pos": "adv",
+     "gloss": "now",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "piakisa ~ piakras",
+     "pos": "",
+     "gloss": "cooks ~ doesn't cook",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "plikisa ~ plikras",
+     "pos": "",
+     "gloss": "looks for ~ doesn't look for",
+     "note": null,
+     "section": "the-ras-form"
+    },
+    {
+     "term": "plun",
+     "pos": "n",
+     "gloss": "food",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "pulisa ~ pulras",
+     "pos": "",
+     "gloss": "plays ~ doesn't play",
+     "note": null,
+     "section": "the-isa-form"
+    },
+    {
+     "term": "sut",
+     "pos": "quan",
+     "gloss": "all",
+     "note": null,
+     "section": "the-ras-form"
+    },
+    {
+     "term": "tuktan",
+     "pos": "n",
+     "gloss": "child",
+     "note": null,
+     "section": "the-ras-form"
+    }
+   ],
+   "review": [
+    {
+     "english": "What is your mother doing?",
+     "target": "Yaptikam dia daukisa?"
+    },
+    {
+     "english": "What are the children doing?",
+     "target": "Tuktan nani ba dia daukisa?"
+    },
+    {
+     "english": "Who is crying?",
+     "target": "Ya inisa ki?"
+    },
+    {
+     "english": "Is the dog playing?",
+     "target": "Yul ba pulisa ki?"
+    },
+    {
+     "english": "The dog is not playing.",
+     "target": "Yul ba pulras."
+    },
+    {
+     "english": "It is looking for food.",
+     "target": "Witin ba plun plikisa."
+    },
+    {
+     "english": "The children are looking for a book.",
+     "target": "Tuktan nani ba buk kum plikisa."
+    },
+    {
+     "english": "We aren't looking for anything.",
+     "target": "Yawan diara plikras."
+    },
+    {
+     "english": "We're speaking Miskito.",
+     "target": "Yawan Miskitu aisisa."
+    },
+    {
+     "english": "What are the women cooking?",
+     "target": "Mairin nani ba dia piakisa?"
+    },
+    {
+     "english": "All the mangoes are very small.",
+     "target": "Mangu nani sut sirpi pali sa."
+    },
+    {
+     "english": "These ones are not small, they're big.",
+     "target": "Naha nani ba sirpi apia sa, tara sa."
+    },
+    {
+     "english": "Why are the women crying now?",
+     "target": "Nanara mairin nani ba dia muni inisa?"
+    },
+    {
+     "english": "Why aren't the men looking for food?",
+     "target": "Waitna nani ba dia muni plun plikras?"
+    },
+    {
+     "english": "Where are the Americans now?",
+     "target": "Miriki nani nanara anira sa ki?"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 4",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_4&oldid=4662186",
+    "revid": 4662186,
+    "timestamp": "2026-08-19T20:33:07Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-5",
+   "number": 5,
+   "title": "Naha wina Bilwi ra",
+   "titleEn": "From here to Bilwi",
+   "sections": [
+    {
+     "id": "to-and-from",
+     "heading": "*To* and *from*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Tuktikam ani**ra** auya?",
+         "Where is your child going (**to**)?"
+        ],
+        [
+         "Witin skul **ra** auya.",
+         "She/He is going **to** school."
+        ],
+        [
+         "Yawan ani**ra** auya?",
+         "Where are we going (**to**)?"
+        ],
+        [
+         "Yawan tawan **ra** auya.",
+         "We are going **to** the village."
+        ],
+        [
+         "Aisikam ani**ra** sa?",
+         "Where is your father (**at**)?"
+        ],
+        [
+         "Witin tawan **wina** aula.",
+         "He is coming **from** the village."
+        ],
+        [
+         "Tuktan nani ba ani **wina** aula?",
+         "Where are the children coming **from**?"
+        ],
+        [
+         "Witin nani skul **wina** aula ki?",
+         "Are they coming **from** school?"
+        ],
+        [
+         "Apia, sap **wina** aula.",
+         "No, they are coming **from** the shop."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer the questions using the word provided."
+       ],
+       "items": [
+        {
+         "prompt": "Witin anira auya? (skul)",
+         "answer": "Witin skul ra auya."
+        },
+        {
+         "prompt": "Mairin ba ani wina aula? (utla)",
+         "answer": "Mairin ba utla wina aula."
+        },
+        {
+         "prompt": "Tuktan na ani wina anira auya? (dur, windar)?",
+         "answer": "Tuktan na dur wina windar ra auya."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "We have already seen that **ra** is a postposition (a relation word that comes *after* a noun) and that it may mean \"in\", \"on\" or \"at\". Here we see that **ra**, which is the most common postposition in Miskito, can also have the meaning of \"to\", as in **skul ra** *to school*, **tawan ra** *to the village*, etc."
+      },
+      {
+       "type": "note",
+       "text": "Remembering that **ra** is sometime joined to the preceding word in writing, you should not be surprised when you read things like **skulra**, **tawanra** etc. We will follow this custom here only with very common combinations such as **anira**."
+      },
+      {
+       "type": "comment",
+       "text": "**Wina** is another postposition: it means \"from\", as in **skul wina** *from school*, **sap wina** *from the shop* and so on."
+      },
+      {
+       "type": "comment",
+       "text": "Here we also see two important irregular verbs: **auya** *goes, is going, go, are going* and **aula** *comes, is coming* etc."
+      }
+     ]
+    },
+    {
+     "id": "here-and-there",
+     "heading": "*Here* and *there*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Aisikam anira iwisa?",
+         "Where does your father sit?."
+        ],
+        [
+         "Aisiki **nahara** iwisa.",
+         "My father sits *here*."
+        ],
+        [
+         "Yaptiki nahara iwras, witin **bahara** iwisa.",
+         "My mother doesn't sit here, she sits **there**."
+        ],
+        [
+         "Tuktan nani ba skul ra auya ki?",
+         "Are the children going to school?"
+        ],
+        [
+         "Apia, witin nani **bahara** waras, **baha wina** aula.",
+         "No, they are not going **there**, they are coming **from there**."
+        ],
+        [
+         "Truk ba **nahara** balras, **naha wina** Bilwi ra auya.",
+         "The car is not coming **here**, it is going **from here** to Bilwi."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "What do these mean?"
+       ],
+       "items": [
+        {
+         "prompt": "Yaptikam anira sa? — Yaptiki nahara sa.",
+         "answer": "Where is your mother? — My mother is here."
+        },
+        {
+         "prompt": "Aisikam aula ki? — Apia, witin nahara balras.",
+         "answer": "Is your father coming? — No, he is not coming here."
+        },
+        {
+         "prompt": "Yawan bahara auya.",
+         "answer": "We are going there."
+        },
+        {
+         "prompt": "Mairin ba bahara dia muni iwisa?",
+         "answer": "Why is the woman sitting there?"
+        },
+        {
+         "prompt": "Nanara witin iwras, witin baha wina nahara aula.",
+         "answer": "She isn't sitting now, she is coming from there to here."
+        },
+        {
+         "prompt": "Miriki nani ba Bilwi ra dia muni waras ki?",
+         "answer": "Why aren't the Americans going to Bilwi?"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "You have learnt that **naha** and **baha** can mean \"this\" and \"that\", but here we see that when followed by **ra** or **wina** they mean \"here\" and \"there\"."
+      },
+      {
+       "type": "note",
+       "text": "As with **anira**, we will spell **nahara** and **bahara** as single words."
+      },
+      {
+       "type": "note",
+       "text": "Do not be surprised to encounter **nahara** and **bahara** contracted to **nâra** and **bâra**. (**Bâra** should ring a bell: you have already seen it in the expression **bara sa**!)"
+      },
+      {
+       "type": "comment",
+       "text": "**Auya** and **aula** are irregular: the main stems of these verbs are **wa-** and **bal-**, as in the negative forms:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**auya**",
+         "*is going, are going*",
+         "**→**",
+         "**waras**",
+         "*isn't going, aren't going*"
+        ],
+        [
+         "**aula**",
+         "*is coming, are coming*",
+         "**→**",
+         "**balras**",
+         "*isn't coming, aren't coming*"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "direct-objects",
+     "heading": "Direct objects",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Mary **utla kum** kaikisa.",
+         "Mary sees **a house**."
+        ],
+        [
+         "Karla **waitna kum ra** kaikisa.",
+         "Karla sees **a man**."
+        ],
+        [
+         "**John ra** kaikisa ki?",
+         "Does she see **John**?"
+        ],
+        [
+         "Au, Karla **witin ra** kaikisa.",
+         "Yes, Karla sees **him**."
+        ],
+        [
+         "Mary **dia** kaikisa?",
+         "**What** does Mary see?"
+        ],
+        [
+         "Witin **truk ba** kaikisa ki?",
+         "Does she see **the car**?"
+        ],
+        [
+         "Apia, witin **truk ba** kaikras, **utla ba** kaikisa.",
+         "No, she doesn't see **the car**, she sees **the house**."
+        ],
+        [
+         "Karla **yaura** kaikisa?",
+         "**Whom** does Karla see?"
+        ],
+        [
+         "Witin **waitna ba ra** kaikisa.",
+         "She sees **the man**."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer the questions using the words given (add *ra* if necessary)."
+       ],
+       "items": [
+        {
+         "prompt": "Jose dia plikisa? (buk kum)",
+         "answer": "Witin buk kum plikisa."
+        },
+        {
+         "prompt": "Witin yaura plikisa? (aisiki)",
+         "answer": "Witin aisiki ra plikisa."
+        },
+        {
+         "prompt": "Yawan dia daukisa? (plun)",
+         "answer": "Yawan plun daukisa."
+        },
+        {
+         "prompt": "Yawan dia kaikisa? (mangu kum kum)",
+         "answer": "Yawan mangu kum kum kaikisa."
+        },
+        {
+         "prompt": "Yawan yaura kaikisa? (tuktan kum kum)",
+         "answer": "Yawan tuktan kum kum ra kaikisa."
+        },
+        {
+         "prompt": "Witin nani yaura kaikisa? (yawan)",
+         "answer": "Witin nani yawan ra kaikisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Yet another use of **ra** is with some direct objects. It is hard to give an exact rule about which direct objects take **ra** and which do not, but simplifying we can give the rule of thumb: use **ra** with *animate* objects (i.e. people and animals). Therefore, **Witin utla ba kaikisa** *He/She sees the house* but **Witin waitna ba ra kaikisa** *He/She sees the man*."
+      },
+      {
+       "type": "note",
+       "text": "Notice that **ra** can come after nouns (**aisiki ra**), pronouns (**witin ra**) or determiners (**waitna ba ra**). The combination **ba ra** is often spelt **bara**."
+      },
+      {
+       "type": "note",
+       "text": "A special case is \"whom\" (\"who\" as direct object): **ya + ra** changes to **yaura**."
+      }
+     ]
+    },
+    {
+     "id": "a-note-on-infinitives",
+     "heading": "A note on infinitives",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "From here onwards we shall follow the traditional custom of citing verbs in the infinitive. Miskito infinitives have the ending **-aia**. The infinitives of the verbs you know so far are:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "ais**aia**",
+         "*to speak*",
+         "**→**",
+         "ais**isa**",
+         "aisa**ras**"
+        ],
+        [
+         "bal**aia**",
+         "*to come*",
+         "**→**",
+         "**aula**",
+         "bal**ras**"
+        ],
+        [
+         "dauk**aia**",
+         "*to make, to do*",
+         "**→**",
+         "dauk**isa**",
+         "dauk**ras**"
+        ],
+        [
+         "in**aia**",
+         "*to cry*",
+         "**→**",
+         "in**isa**",
+         "in**ras**"
+        ],
+        [
+         "iw**aia**",
+         "*to sit*",
+         "**→**",
+         "iw**isa**",
+         "iw**ras**"
+        ],
+        [
+         "k**aia**",
+         "*to be*",
+         "**→**",
+         "**sa**",
+         "(apia sa)"
+        ],
+        [
+         "kaik**aia**",
+         "*to see*",
+         "**→**",
+         "kaik**isa**",
+         "kaik**ras**"
+        ],
+        [
+         "piak**aia**",
+         "*to cook*",
+         "**→**",
+         "piak**isa**",
+         "piak**ras**"
+        ],
+        [
+         "plik**aia**",
+         "*to look for*",
+         "**→**",
+         "plik**isa**",
+         "plik**ras**"
+        ],
+        [
+         "pul**aia**",
+         "*to play*",
+         "**→**",
+         "pul**isa**",
+         "pul**ras**"
+        ],
+        [
+         "w**aia**",
+         "*to go*",
+         "**→**",
+         "**auya**",
+         "wa**ras**"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "In most cases we can obtain the verbs stem just by removing **-aia**, and to the resulting stem the regular endings (**-isa, -ras** etc.) are then added. Any exceptions will be noted as they arise. Notice in particular that the infinitive of the irregular verb \"to be\" (present: **sa**) is **kaia**!"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ani wina",
+     "pos": "",
+     "gloss": "where from",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "aula",
+     "pos": "negative of **balaia**",
+     "gloss": "",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "auya",
+     "pos": "negative of **waia**",
+     "gloss": "",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "baha wina",
+     "pos": "",
+     "gloss": "from there",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "bahara",
+     "pos": "adv",
+     "gloss": "there",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "balaia",
+     "pos": "irreg v",
+     "gloss": "come",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "iwaia",
+     "pos": "v",
+     "gloss": "to sit",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "kaikaia",
+     "pos": "v",
+     "gloss": "to see",
+     "note": null,
+     "section": "direct-objects"
+    },
+    {
+     "term": "naha wina",
+     "pos": "",
+     "gloss": "from here",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "nahara",
+     "pos": "adv",
+     "gloss": "here",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "skul",
+     "pos": "n",
+     "gloss": "school",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "truk",
+     "pos": "n",
+     "gloss": "car, truck, motor vehicle",
+     "note": null,
+     "section": "here-and-there"
+    },
+    {
+     "term": "waia",
+     "pos": "irreg v",
+     "gloss": "go",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "wina",
+     "pos": "post",
+     "gloss": "from",
+     "note": null,
+     "section": "to-and-from"
+    },
+    {
+     "term": "yaura",
+     "pos": "",
+     "gloss": "whom",
+     "note": null,
+     "section": "direct-objects"
+    }
+   ],
+   "review": [
+    {
+     "english": "Nanara yawan tawan __________ __________.",
+     "target": "ra, auya"
+    },
+    {
+     "english": "Tuktikam skul __________ auya ki?",
+     "target": "ra"
+    },
+    {
+     "english": "Plun ba __________ sa? — Yaptikam nanara sap __________ aula.",
+     "target": "anira, wina"
+    },
+    {
+     "english": "Yabal na Bilwi ra __________ ki?",
+     "target": "auya"
+    },
+    {
+     "english": "Apia, yabal na bahara __________.",
+     "target": "waras"
+    },
+    {
+     "english": "Tuktikam nani ba dia muni __________ balras?",
+     "target": "nahara"
+    },
+    {
+     "english": "Truk ba __________ auya?",
+     "target": "anira"
+    },
+    {
+     "english": "Naha __________ yawan mairin nani sut __________ kaikisa.",
+     "target": "wina, ra"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 5",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_5&oldid=4659504",
+    "revid": 4659504,
+    "timestamp": "2026-08-15T11:30:51Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-6",
+   "number": 6,
+   "title": "Nahwala, yauhka",
+   "titleEn": "Yesterday, tomorrow",
+   "sections": [
+    {
+     "id": "with",
+     "heading": "*With*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Aisiki nahara sa. Witin yaptiki **wal** sa.",
+         "My father is here. He is **with** my mother."
+        ],
+        [
+         "Waitna na aisiki ra hilp munisa. Witin aisiki **wal** Bilwi ra auya. Waitna ba witin **wal** wark plikisa.",
+         "This man is helping my father. He is going to Bilwi **with** my father. The man is looking for work **with** him."
+        ],
+        [
+         "Tuktan nani ba dia daukisa? Witin nani yul kum **wal** pulisa.",
+         "What are the children doing? They are playing **with** a dog."
+        ],
+        [
+         "Yaptiki yang **wal** prias watla ra aula. Prias watla ra witin yang **wal** iwisa.",
+         "My mother is coming to church **with** me. She sits **with me** in church."
+        ],
+        [
+         "Maria ya **wal** aisisa? Witin Jan **wal** aisisa.",
+         "Who is Maria talking **with**? She is talking **with** John."
+        ],
+        [
+         "Yawan skul ra tuktan nani ba **wal** sa.",
+         "We are **with** the children in the school."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer in the affirmative making a sentence with the word given and **wal**:"
+       ],
+       "items": [
+        {
+         "prompt": "Witin tawan ra auya ki? (aisiki)",
+         "answer": "Au, witin (tawan ra) aisiki wal auya."
+        },
+        {
+         "prompt": "Tuktikam pulisa ki? (yul ba)",
+         "answer": "Au, witin yul ba wal pulisa."
+        },
+        {
+         "prompt": "Witin Miskitu aisisa ki? (yang)",
+         "answer": "Au, witin Miskitu yang wal aisisa."
+        },
+        {
+         "prompt": "Aisikam ba wark plikisa ki? (waitna nani sut)",
+         "answer": "Au, witin waitna nani sut wal wark plikisa."
+        },
+        {
+         "prompt": "Mairin ba nahara iwisa ki? (yaptiki)",
+         "answer": "Au, witin yaptiki wal iwisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Here we learn a new postposition, **wal**, equivalent to the English preposition \"with\", e.g. **yaptiki wal** *with my mother*."
+      },
+      {
+       "type": "note",
+       "text": "**Hilp munaia** *to help* is a compound verb made up of two parts: the noun **hilp** *help* (from English) and the verb **munaia** *do, make* (similar meaning to **daukaia**)."
+      },
+      {
+       "type": "note",
+       "text": "**Prias watla** *church* is a compound noun, also made up of two parts: **prias** *prayers* (from English) and **watla** *house*. (**Watla** is a special form of **utla**, which you already know; you will learn about such forms later.)"
+      }
+     ]
+    },
+    {
+     "id": "the-future-tense",
+     "heading": "The future tense",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Yauhka aisiki Bilwi ra **waisa**.",
+         "Tomorrow my father **will go** to Bilwi."
+        ],
+        [
+         "Witin bahara dia **daukaisa**?",
+         "What **will** he **do** there?"
+        ],
+        [
+         "Bahara witin wark **plikaisa**.",
+         "He **will look for** work there."
+        ],
+        [
+         "Waitna wala nani na sin witin wal **waisa**.",
+         "These other men **will go** with him."
+        ],
+        [
+         "Waitna nani ba witin ra **hilp munaisa**.",
+         "The men **will help** him."
+        ],
+        [
+         "Yaptiki taura plun **piakaisa**, ningkara prias watla ra **balaisa**.",
+         "My mother **will** cook the food first, afterwards she **will come** to the church."
+        ],
+        [
+         "Witin yang wal **iwaisa**.",
+         "She **will sit** with me."
+        ],
+        [
+         "Maria Jan wal **aisaisa**.",
+         "Maria **will speak** with John."
+        ],
+        [
+         "Yawan skul ra **kaisa**.",
+         "We **will be** in school."
+        ],
+        [
+         "Yawan tuktan nani ba wal **pulaisa**.",
+         "We **will play** with the children."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer in the negative, and say the person/people will do it tomorrow."
+       ],
+       "items": [
+        {
+         "prompt": "Jan nanara wark plikisa ki?",
+         "answer": "Apia. Witin yauhka wark plikaisa."
+        },
+        {
+         "prompt": "Witin nanara plun piakisa ki?",
+         "answer": "Apia. Witin yauhka plun piakaisa."
+        },
+        {
+         "prompt": "Yawan Bilwi ra nanara auya ki?",
+         "answer": "Apia. Yawan yauhka waisa."
+        },
+        {
+         "prompt": "Witin nani yaptikam ra nanara hilp munisa ki?",
+         "answer": "Apia. Witin nani yauhka hilp munaisa."
+        },
+        {
+         "prompt": "Tuktikam skul ra nanara aula ki?",
+         "answer": "Apia. Witin yauhka balaisa."
+        },
+        {
+         "prompt": "Tuktan ba nanara aisikam wal sa ki?",
+         "answer": "Apia. Yauhka witin wal kaisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The future tense is formed by removing the **-aia** ending of the infinitive, and adding **-aisa**: **dauk-aisa** *will make*, **plik-aisa** *will look for*, **ais-aisa** *will speak*, **bal-aisa** *will come*, **w-aisa** *will go*, **k-aisa** *will be*, etc."
+      }
+     ]
+    },
+    {
+     "id": "the-past-tense",
+     "heading": "The past tense",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Nahwala aisiki tawan ra **wan**.",
+         "Yesterday my father **went** to the village."
+        ],
+        [
+         "Witin bahara dia **daukan**?",
+         "What **did** he **do** there?"
+        ],
+        [
+         "Witin tawan ra wark **plikan**.",
+         "He **looked for** work in the village."
+        ],
+        [
+         "Yaptikam utla ra **kan** ki?",
+         "**Was** your mother at home?"
+        ],
+        [
+         "Apia. Witin yang wal **balan**.",
+         "No. She **came** with me."
+        ],
+        [
+         "Witin prias watla ra ya wal **iwan**? — Witin yang wal **iwan**.",
+         "Who **did** she **sit** with in church? — She **sat** with me."
+        ],
+        [
+         "Tuktan nani ba anira **kan**? — Witin nani utla ra **kan**.",
+         "**Were** the children at home too? — Yes, they **were** at home."
+        ],
+        [
+         "Witin nani dia **daukan**?",
+         "What **did** they **do**?"
+        ],
+        [
+         "Tuktan wala nani ba wal **pulan** ki?",
+         "**Did** they **play** with the other children?"
+        ],
+        [
+         "Taura witin nani **pulan**, ningkara yaptiki ra **hilp munan**.",
+         "First they **played**, afterwards they **helped** my mother."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer in the negative, and say the person/people did it yesterday."
+       ],
+       "items": [
+        {
+         "prompt": "Aisikam nanara wark plikisa ki?",
+         "answer": "Apia. Witin nahwala wark plikan."
+        },
+        {
+         "prompt": "Karla nanara plun piakisa ki?",
+         "answer": "Apia. Witin nahwala plun piakan."
+        },
+        {
+         "prompt": "Yawan tawan ra nanara auya ki?",
+         "answer": "Apia. Yawan nahwala tawan ra wan."
+        },
+        {
+         "prompt": "Tuktan nani ba skul ra nanara pulisa ki?",
+         "answer": "Apia. Witin nani nahwala pulan."
+        },
+        {
+         "prompt": "Tuktikam buk ba nanara kaikisa ki?",
+         "answer": "Apia. Witin buk ba nahwala kaikan."
+        },
+        {
+         "prompt": "Buk ba nanara tibil ra sa ki?",
+         "answer": "Apia. Buk ba nahwala tibil ra kan."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The past tense is formed by removing the **-aia** ending of the infinitive, and, for most verbs, adding **-an**: **dauk-an** *made*, **plik-an** *looked for*, **ais-an** *spoke*, **bal-an** *came*, **w-an** *went*, **k-an** *was*, etc."
+      },
+      {
+       "type": "comment",
+       "text": "The following table sums up the five forms of each verb that you now know (irregularities are in *italics*):"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Infinitive",
+        "Meaning",
+        "Present",
+        "Negative",
+        "Future",
+        "Past"
+       ],
+       "rows": [
+        [
+         "**aisaia**",
+         "*speak*",
+         "**aisisa**",
+         "**ais*a*ras**",
+         "**aisaisa**",
+         "**aisan**"
+        ],
+        [
+         "**balaia**",
+         "*come*",
+         "***aula***",
+         "**balras**",
+         "**balaisa**",
+         "**balan**"
+        ],
+        [
+         "**daukaia**",
+         "*make, do*",
+         "**daukisa**",
+         "**daukras**",
+         "**daukaisa**",
+         "**daukan**"
+        ],
+        [
+         "**inaia**",
+         "*cry*",
+         "**inisa**",
+         "**inras**",
+         "**inaisa**",
+         "**inan**"
+        ],
+        [
+         "**iwaia**",
+         "*sit*",
+         "**iwisa**",
+         "**iwras**",
+         "**iwaisa**",
+         "**iwan**"
+        ],
+        [
+         "**kaia**",
+         "*be*",
+         "***sa***",
+         "***apia sa***",
+         "**kaisa**",
+         "**kan**"
+        ],
+        [
+         "**kaikaia**",
+         "*see*",
+         "**kaikisa**",
+         "**kaikras**",
+         "**kaikaisa**",
+         "**kaikan**"
+        ],
+        [
+         "**munaia**",
+         "*do*",
+         "**munisa**",
+         "**munras**",
+         "**munaisa**",
+         "**munan**"
+        ],
+        [
+         "**piakaia**",
+         "*cook*",
+         "**piaakisa**",
+         "**piakras**",
+         "**piakaisa**",
+         "**piakan**"
+        ],
+        [
+         "**plikaia**",
+         "*look for*",
+         "**plikisa**",
+         "**plikras**",
+         "**plikaisa**",
+         "**plikan**"
+        ],
+        [
+         "**pulaia**",
+         "*play*",
+         "**pulisa**",
+         "**pulras**",
+         "**pulaisa**",
+         "**pulan**"
+        ],
+        [
+         "**waia**",
+         "*go*",
+         "***auya***",
+         "**w*a*ras**",
+         "**waisa**",
+         "**wan**"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "hilp munaia",
+     "pos": "cpd v",
+     "gloss": "to help",
+     "note": null,
+     "section": "with"
+    },
+    {
+     "term": "nahwala",
+     "pos": "adv",
+     "gloss": "yesterday",
+     "note": null,
+     "section": "the-past-tense"
+    },
+    {
+     "term": "ningkara",
+     "pos": "adv",
+     "gloss": "afterwards",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "prias watla",
+     "pos": "cpd n",
+     "gloss": "church",
+     "note": null,
+     "section": "with"
+    },
+    {
+     "term": "taura",
+     "pos": "adv",
+     "gloss": "first",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "wal",
+     "pos": "post",
+     "gloss": "with",
+     "note": null,
+     "section": "with"
+    },
+    {
+     "term": "wala",
+     "pos": "quan",
+     "gloss": "other",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "wark",
+     "pos": "n",
+     "gloss": "work",
+     "note": null,
+     "section": "with"
+    },
+    {
+     "term": "yang",
+     "pos": "pron",
+     "gloss": "I, me",
+     "note": null,
+     "section": "with"
+    },
+    {
+     "term": "yauhka",
+     "pos": "adv",
+     "gloss": "tomorrow",
+     "note": null,
+     "section": "the-future-tense"
+    }
+   ],
+   "review": [
+    {
+     "english": "First she went to the shop. Afterwards she cooked the food.",
+     "target": "Taura witin sap ra wan. Ningkara plun ba piakan."
+    },
+    {
+     "english": "My mother came with me.",
+     "target": "Yaptiki yang wal balan."
+    },
+    {
+     "english": "Why are they looking for work?",
+     "target": "Witin nani dia muni wark plikisa?"
+    },
+    {
+     "english": "What are they going to do tomorrow?",
+     "target": "Witin nani yauhka dia daukaisa?"
+    },
+    {
+     "english": "My children will speak Miskito at school.",
+     "target": "Tuktiki nani skul ra Miskitu aisaisa."
+    },
+    {
+     "english": "One book was big. The other book was small.",
+     "target": "Buk kum tara kan. Buk wala ba sirpi kan."
+    },
+    {
+     "english": "Will we go to church? No, we'll help your mother in the house.",
+     "target": "Yawan prias watla ra waisa ki? Apia, yawan utla ra yaptikam ra hilp munaisa."
+    },
+    {
+     "english": "Tomorrow an American will come to the village.",
+     "target": "Yauhka Miriki kum tawan ra balaisa."
+    },
+    {
+     "english": "All the children were very poor.",
+     "target": "Tuktan nani sut umpira pali kan."
+    },
+    {
+     "english": "Some men sat in the car. The children sat on the ground. Then (\"afterwards\") the woman spoke.",
+     "target": "Waitna kum kum truk ra iwan. Tuktan nani ba tasba ra iwan. Ningkara mairin ba aisan."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 6",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_6&oldid=4662187",
+    "revid": 4662187,
+    "timestamp": "2026-08-19T20:33:35Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-7",
+   "number": 7,
+   "title": "Inglis aisisma ki?",
+   "titleEn": "Do you speak English?",
+   "sections": [
+    {
+     "id": "i-am",
+     "heading": "*I am*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Maria **sna**.",
+         "**I am** Maria."
+        ],
+        [
+         "Mairin kum **sna**.",
+         "**I am** a woman."
+        ],
+        [
+         "Yaptikam **sna**.",
+         "**I am** your mother."
+        ],
+        [
+         "Tiara **sna**.",
+         "**I am** young."
+        ],
+        [
+         "Bilwi ra **sna**.",
+         "**I am** in Bilwi."
+        ],
+        [
+         "Nahara **sna**.",
+         "**I am** here."
+        ],
+        [
+         "Tuktan nani ba wal **sna**.",
+         "**I am** with the children."
+        ],
+        [
+         "Umpira **apia sna**.",
+         "**I am not** poor."
+        ],
+        [
+         "**Yang** nahara skul ra man wal **sna**.",
+         "**I am** here in the school with you."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Change the subject form **witin** to **yang**:"
+       ],
+       "items": [
+        {
+         "prompt": "Witin waitna kum sa.",
+         "answer": "Yang waitna kum sna."
+        },
+        {
+         "prompt": "Witin nahara sa.",
+         "answer": "Yang nahara sna."
+        },
+        {
+         "prompt": "Witin umpira sa.",
+         "answer": "Yang umpira sna."
+        },
+        {
+         "prompt": "Witin utla ra sa.",
+         "answer": "Yang utla ra sna."
+        },
+        {
+         "prompt": "Witin sirpi pali sa.",
+         "answer": "Yang sirpi pali sna."
+        },
+        {
+         "prompt": "Witin skul ra apia sa.",
+         "answer": "Yang skul ra apia sna."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**Sna** *I am*, **apia sna** *I am not*."
+      },
+      {
+       "type": "note",
+       "text": "Since these already express the first-person notion, it is not necessary to say **yang** *I* with them, although you can: **(Yang) Jan sna** *I am John*, **(Yang) yaptikam apia sna** *I am not your mother*."
+      }
+     ]
+    },
+    {
+     "id": "you-are",
+     "heading": "*You are*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Jan **sma**.",
+         "**You are** John."
+        ],
+        [
+         "Waitna kum **sma**.",
+         "**You are** a man."
+        ],
+        [
+         "Aisiki **sma** ki?",
+         "**Are you** my father?"
+        ],
+        [
+         "Tiara pali **sma**.",
+         "**You are** very young."
+        ],
+        [
+         "Tawan ra **sma**.",
+         "**You are** in the village."
+        ],
+        [
+         "Anira **sma** ki?",
+         "Where **are you**?"
+        ],
+        [
+         "Ya wal **sma** ki?",
+         "Who **are you** with?"
+        ],
+        [
+         "Umpira **apia sma**.",
+         "**You are not** poor."
+        ],
+        [
+         "**Man** nahara skul ra yang wal **sma**.",
+         "**You are** here in the school with me."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer these questions, taking the words in parentheses as cues:"
+       ],
+       "items": [
+        {
+         "prompt": "Nahara sma ki? (au)",
+         "answer": "Au, nahara sna."
+        },
+        {
+         "prompt": "Yaptikam ba wal sma ki? (apia)",
+         "answer": "Apia, yaptiki ba wal apia sna."
+        },
+        {
+         "prompt": "Anira sma? (skul)",
+         "answer": "Skul ra sna."
+        },
+        {
+         "prompt": "Tuktan kum sma ki? (apia)",
+         "answer": "Apia, tukan kum apia sna."
+        },
+        {
+         "prompt": "Aisikam anira sa? (tawan)",
+         "answer": "Aisiki tawan ra sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**Sma** *you are*, **apia sma** *you are not*."
+      },
+      {
+       "type": "note",
+       "text": "As with **(yang) sna**, **man** *you* can be omitted with **sma**."
+      },
+      {
+       "type": "comment",
+       "text": "Forms of the present tense of **kaia** *to be* that you now know:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "first person (*I...*)",
+         "**sna**"
+        ],
+        [
+         "second person (*you...*)",
+         "**sma**"
+        ],
+        [
+         "third person (*she, he, they...*; also **yawan** *we* inclusive)",
+         "**sa**"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "some-personal-pronouns",
+     "heading": "Some personal pronouns",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Yang** utla ra sna.",
+         "**I** am at home."
+        ],
+        [
+         "**Man** sin utla ra sma.",
+         "**You** are also at home."
+        ],
+        [
+         "**Witin** utla ra sa.",
+         "**She/He** is at home."
+        ],
+        [
+         "**Witin nani** sut utla ra sa!",
+         "**They** are all at home!"
+        ],
+        [
+         "**Yawan** utla ra sa.",
+         "**We** (you and I) are at home."
+        ],
+        [
+         "Man **yang wal** sma.",
+         "You are **with me**."
+        ],
+        [
+         "Yang **man wal** sna.",
+         "I am **with you**."
+        ],
+        [
+         "Yawan **witin wal** sa.",
+         "We are **with her/him**."
+        ],
+        [
+         "Yawan **witin nani wal** sa.",
+         "We are **with them**."
+        ],
+        [
+         "Witin nani **yawan wal** sa.",
+         "They are **with us**."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Place **yang, man** or **witin** at the beginning of the sentence as appropriate:"
+       ],
+       "items": [
+        {
+         "prompt": "Anira sma?",
+         "answer": "Man anira sma?"
+        },
+        {
+         "prompt": "Miriki apia sna.",
+         "answer": "Yang Miriki apia sna."
+        },
+        {
+         "prompt": "Miskitu sa.",
+         "answer": "Witin Miskitu sa."
+        },
+        {
+         "prompt": "Prias watla ra sna.",
+         "answer": "Yang prias watla ra sna."
+        },
+        {
+         "prompt": "Rum ra sma ki?",
+         "answer": "Man rum ra sma ki?"
+        },
+        {
+         "prompt": "Sirpi pali sna.",
+         "answer": "Yang sirpi pali sna."
+        },
+        {
+         "prompt": "Yaptiki wal apia sna.",
+         "answer": "Yang yaptiki wal apia sna."
+        },
+        {
+         "prompt": "Bahara sa.",
+         "answer": "Witin bahara sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "You also now know the following personal pronouns:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "*I*",
+         "**yang**"
+        ],
+        [
+         "*you*",
+         "**man**"
+        ],
+        [
+         "*she, he*",
+         "**witin**"
+        ],
+        [
+         "*they*",
+         "**witin nani**"
+        ],
+        [
+         "*we* inclusive, i.e. *you and I*",
+         "**yawan**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "These pronouns may function in different grammatical roles in the sentence: as subject, object, complement of a postposition..."
+      }
+     ]
+    },
+    {
+     "id": "the-present-tense",
+     "heading": "The present tense",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Miskitu **aisisna**.",
+         "**I speak** Miskito."
+        ],
+        [
+         "Inglis sin **aisisma** ki? — Au, yang Inglis pain **aisisna**.",
+         "**Do you speak** English too? — Yes, **I speak** English well."
+        ],
+        [
+         "Witin Ispail baman **aisisa**.",
+         "She/He only **speaks** Spanish."
+        ],
+        [
+         "Dia **daukisma**? — Yang utla wina **takisna**.",
+         "What **are you doing**? — **I am going out** of the house."
+        ],
+        [
+         "Dia muni **inisma**? — Yaptiki **plikisna**.",
+         "Why **are you crying**? — **I am looking for** my mother."
+        ],
+        [
+         "Man wark **takisma**? — Apia, Miskitu bila baman lan **takisna**.",
+         "**Are you working**? — No, **I am** only **learning** Miskito."
+        ],
+        [
+         "Naha wina tuktiki nani ba ra pain **kaikisna**.",
+         "From here **I see** my children well."
+        ],
+        [
+         "Tuktan nani ba ra **walisma**? Au, witin ra **walisna**.",
+         "**Do you hear** the children? Yes, **I hear** them."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Fill the blank with an appropriate present tense form of the verb whose infinitive is given."
+       ],
+       "items": [
+        {
+         "prompt": "Yang Inglis __________. (aisaia)",
+         "answer": "Yang Inglis aisisna."
+        },
+        {
+         "prompt": "Man yul ba __________ ki? (kaikaia)",
+         "answer": "Man yul ba kaikisma ki?"
+        },
+        {
+         "prompt": "Witin aisiki wal __________. (wark takaia)",
+         "answer": "Witin aisiki wal wark takisa."
+        },
+        {
+         "prompt": "Yang yul nani ba __________. (walaia)",
+         "answer": "Yang yul nani ba walisna."
+        },
+        {
+         "prompt": "Man tuktan kum __________. (kaia)",
+         "answer": "Man tuktan kum sma."
+        },
+        {
+         "prompt": "Yang Miskitu bila baman __________. (aisaia)",
+         "answer": "Yang Miskitu bila baman aisisna."
+        },
+        {
+         "prompt": "Man yaura __________? (plikaia)",
+         "answer": "Man yaura plikisma?"
+        },
+        {
+         "prompt": "Witin sap wina __________. (takaia)",
+         "answer": "Witin sap wina takisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "It was explained before that a verb form such as **daukisa** comes from **dauki** (a participle, *doing*) and **sa** *is*. In order to say *I am doing, you are doing..*, and also *I do, you do...*, the appropriate form of *to be* is placed after the *i*-form (e.g. **dauki**), and this gives us the regular present tense, with these endings:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "first person",
+         "**-isna**"
+        ],
+        [
+         "second person",
+         "**-isma**"
+        ],
+        [
+         "third person, *yawan*",
+         "**-isa**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Examples:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "***daukaia** do*",
+         "***kaikaia** see*",
+         "***pulaia** play*",
+         "***aisaia** speak*"
+        ],
+        [
+         "1",
+         "**daukisna**",
+         "**kaikisna**",
+         "**pulisna**",
+         "**aisisna**"
+        ],
+        [
+         "2",
+         "**daukisma**",
+         "**kaikisma**",
+         "**pulisma**",
+         "**aisisma**"
+        ],
+        [
+         "3, *yawan*",
+         "**daukisa**",
+         "**kaikisa**",
+         "**pulisa**",
+         "**aisisa**"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The compound verbs **wark takaia** *to work* and **lan takaia** *to learn* are formed from the borrowings from English **wark** (\"work\") and **lan** (\"learn\") and the Miskito verb **takaia**. Used as a simple verb, **takaia** means \"go out, come out\"."
+      }
+     ]
+    },
+    {
+     "id": "the-future-tense",
+     "heading": "The future tense",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Yauhka dia **daukaisma**? — Miskitu bila lan **takaisna**.",
+         "What **are you going to do** tomorrow? — **I am going to study** (the) Miskito (language)."
+        ],
+        [
+         "Yaptiki sap ra dimaisa bara yang witin wal sap ra **dimaisna**.",
+         "My mother will go into the shop and **I will go in** with her."
+        ],
+        [
+         "Man sap ra dia **atkaisma**? Yang mangu kum kum **atkaisna**.",
+         "What **are you going to buy** in the shop? — **I am going to buy** some mangoes."
+        ],
+        [
+         "Buk kum sin **atkaisma** ki? — Apia, yaptiki buk kum nahwala atkan.",
+         "**Are you going to buy** a book too? — No, my mother bought a book yesterday."
+        ],
+        [
+         "Man aisiki ra ahkia **kaikaisma**? — Tisku **kaikaisna**, bara witin wal **aisaisna**.",
+         "When **are you going to see** my father? — **I will see** him soon, and then **I will speak** with him."
+        ],
+        [
+         "Prias watla ra ningkara **dimaisna**.",
+         "**I will go into** the church afterwards."
+        ],
+        [
+         "Man anira **iwaisma** ki? — Mairin nani wala ba wal **iwaisna**.",
+         "Where **will you sit**? — **I will sit** with the other women."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Answer the questions using the time words given:"
+       ],
+       "items": [
+        {
+         "prompt": "Ahkia balaisma? (yauhka)",
+         "answer": "Yauhka balaisna."
+        },
+        {
+         "prompt": "Truk kum ahkia atkaisma? (tisku)",
+         "answer": "(Truk kum) tisku atkaisna."
+        },
+        {
+         "prompt": "Aisikam ba yang wal ahkia aisaisa? (ningkara)",
+         "answer": "Man wal ningkara aisaisa."
+        },
+        {
+         "prompt": "Ahkia utla ra kaisma? (yauhka)",
+         "answer": "Yauhka kaisna."
+        },
+        {
+         "prompt": "Yawan ahkia takaisa? (ningkara)",
+         "answer": "Yawan ningkara takaisa."
+        },
+        {
+         "prompt": "Tuktikam ahkia kaikaisna? (tisku pali)",
+         "answer": "Tisku pali kaikaisma."
+        },
+        {
+         "prompt": "Witin nani skul ra ahkia dimaisa? (yauhka)",
+         "answer": "Witin nani skul ra yauhka dimaisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The endings of the future tense are similar to those of the present, but begin with *ai* rather than *i*. Another way to produce the future is to remove the final *-a* from the infinitive and add, in its place, the present-tense forms of **kaia**, thus **daukaia → daukai- → daukaisna, daukaisma, daukaisa**. Compare the present and the future of **daukaia**:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "PRESENT",
+         "FUTURE"
+        ],
+        [
+         "1",
+         "**daukisna**",
+         "**daukaisna**"
+        ],
+        [
+         "2",
+         "**daukisma**",
+         "**daukaisma**"
+        ],
+        [
+         "3, *yawan*",
+         "**daukisa**",
+         "**daukaisa**"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "**Miskitu bila** *the Miskito language, Miskito* is a compound noun formed from **Miskitu** and **bila**, which basically means \"mouth\" but also \"language\" (and numerous other meanings, to be seen later)."
+      },
+      {
+       "type": "note",
+       "text": "**Bara** is commonly used as a connecting word to mean \"and then\", \"and so\", or just \"and\". (Not to be confused with **bara sa** *there is/are*, **bara kan** *there was/were*, **bara kaisa** *there will be*.)"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ahkia",
+     "pos": "adv",
+     "gloss": "when",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "atkaia",
+     "pos": "v",
+     "gloss": "buy",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "baman",
+     "pos": "adv",
+     "gloss": "only",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "bara",
+     "pos": "con",
+     "gloss": "and then, and so",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "dimaia",
+     "pos": "v",
+     "gloss": "go in, enter",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "Inglis",
+     "pos": "n",
+     "gloss": "English",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "Ispail",
+     "pos": "n",
+     "gloss": "Spanish",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "lan takaia",
+     "pos": "cpd v",
+     "gloss": "to learn",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "man",
+     "pos": "pron",
+     "gloss": "you",
+     "note": null,
+     "section": "i-am"
+    },
+    {
+     "term": "Miskitu bila",
+     "pos": "cpd n",
+     "gloss": "Miskito (language)",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "pain",
+     "pos": "adv",
+     "gloss": "well",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "takaia",
+     "pos": "v",
+     "gloss": "go out",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "tisku",
+     "pos": "adv",
+     "gloss": "soon",
+     "note": null,
+     "section": "the-future-tense"
+    },
+    {
+     "term": "walaia",
+     "pos": "v",
+     "gloss": "hear",
+     "note": null,
+     "section": "the-present-tense"
+    },
+    {
+     "term": "wark takaia",
+     "pos": "cpd v",
+     "gloss": "to work",
+     "note": null,
+     "section": "the-present-tense"
+    }
+   ],
+   "review": [
+    {
+     "english": "Yang utla ra yaptiki ra __________ munaisna. (pain — hilp — wark)",
+     "target": "Yang utla ra yaptiki ra hilp munaisna."
+    },
+    {
+     "english": "Tibil ra buk kum __________ kaikisna. (baman — bara — bila)",
+     "target": "Tibil ra buk kum baman kaikisna."
+    },
+    {
+     "english": "Yawan yauhka mangu kum kum __________. (atkan — atkaisna — atkaisa)",
+     "target": "Yawan yauhka mangu kum kum atkaisa."
+    },
+    {
+     "english": "Miskitu bila pain lan __________. (takisma — atkisma — inisma)",
+     "target": "Miskitu bila pain lan takisma."
+    },
+    {
+     "english": "Miriki na Miskitu bila lan takan __________ yawan wal pain aisisa. (man — kum — bara)",
+     "target": "Miriki na Miskitu bila lan takan bara yawan wal pain aisisa."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 7",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_7&oldid=4662193",
+    "revid": 4662193,
+    "timestamp": "2026-08-19T20:36:00Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-8",
+   "number": 8,
+   "title": "Anira auma ki?",
+   "titleEn": "Where are you going?",
+   "sections": [
+    {
+     "id": "go-come-know-and-want",
+     "heading": "*Go, come, know* and *want*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": []
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Fill in the blank using the correct form of the verb given:"
+       ],
+       "items": [
+        {
+         "prompt": "Yang Bilwi ra __________. *(waia)*",
+         "answer": "Yang Bilwi ra auna."
+        },
+        {
+         "prompt": "Man yang wal __________ ki? *(balaia)*",
+         "answer": "Man yang wal aulma ki?"
+        },
+        {
+         "prompt": "Man dia muni __________? *(waia)*",
+         "answer": "Man dia muni auma?"
+        },
+        {
+         "prompt": "Yang sap kum ra __________. *(waia)*",
+         "answer": "Yang sap kum ra auna."
+        },
+        {
+         "prompt": "Sap ra man dia __________? *(want kaia)*",
+         "answer": "Sap ra man dia want sma?"
+        },
+        {
+         "prompt": "Yang diara __________. *(want kaia - negative)*",
+         "answer": "Yang diara want apia sna."
+        },
+        {
+         "prompt": "Tuktiki buk kum kum __________. *(want kaia)*",
+         "answer": "Tuktiki buk kum kum want sa."
+        },
+        {
+         "prompt": "Yang tuktikam ra pain __________. *(nu kaia)*",
+         "answer": "Yang tuktikam ra pain nu sna."
+        },
+        {
+         "prompt": "Witin buk nani __________. *(laik pali kaia - like a lot)*",
+         "answer": "Witin buk nani laik pali sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Present tense forms of the irregular verbs **waia** *go* and **balaia** *come*:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "**waia** *to go*",
+         "",
+         "**balaia** *to come*"
+        ],
+        [
+         "1",
+         "**auna**",
+         "",
+         "**aulna**"
+        ],
+        [
+         "2",
+         "**auma**",
+         "",
+         "**aulma**"
+        ],
+        [
+         "3, *yawan*",
+         "**auya**",
+         "",
+         "**aula**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "A few common compound verbs have **kaia** *to be* as their second component, the first component being an English loan word. The present tense of three of these are shown here:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "**nu kaia** *to know*",
+         "",
+         "**want kaia** *to want*",
+         "",
+         "**laik kaia** *to like*"
+        ],
+        [
+         "1",
+         "**nu sna**",
+         "",
+         "**want sna**",
+         "",
+         "**laik sna**"
+        ],
+        [
+         "2",
+         "**nu sma**",
+         "",
+         "**want sma**",
+         "",
+         "**laik sma**"
+        ],
+        [
+         "3, *yawan*",
+         "**nu sa**",
+         "",
+         "**want sa**",
+         "",
+         "**laik sa**"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "the-negative",
+     "heading": "The negative",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": []
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Make negative:"
+       ],
+       "items": [
+        {
+         "prompt": "Yaptiki ra kaikisna.",
+         "answer": "Yaptiki ra kaikras sna."
+        },
+        {
+         "prompt": "Buk kum plikisma.",
+         "answer": "Buk kum plikras sma."
+        },
+        {
+         "prompt": "Witin kalila nani atkisa.",
+         "answer": "Witin kalila nani atkras sa."
+        },
+        {
+         "prompt": "Utla kum brisna.",
+         "answer": "Utla kum briras sna."
+        },
+        {
+         "prompt": "Naha want sna.",
+         "answer": "Naha want apia sna."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "As we saw earlier, the form of verbs in **-ras** is a negative participle. The various tenses and persons can be expressed in the negative by placing the corresponding form of **kaia** after **-ras**, so for example the negative present tense of **daukaia** *to do* (next to the affirmative for comparison) is:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "AFFIRMATIVE",
+         "NEGATIVE"
+        ],
+        [
+         "1",
+         "**daukisna**",
+         "**daukras sna**"
+        ],
+        [
+         "2",
+         "**daukisma**",
+         "**daukras sma**"
+        ],
+        [
+         "3, *yawan*",
+         "**daukisa**",
+         "**daukras sa**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "We can also use other tenses of **kaia** to form the corresponding negative tenses. However, the auxiliary **kaia** may be omitted leaving just the *-ras*-form; the intended person and tense must then be inferred from the context."
+      },
+      {
+       "type": "note",
+       "text": "Remember: **kaia** itself has no *-ras*-form; **apia** is placed in front of the affirmative forms to make them negative: **apia sna/sma/sa**. The same holds for compounds with **kaia** such as **want kaia, nu kaia** etc.: **want apia sna** and so on."
+      },
+      {
+       "type": "note",
+       "text": "The verbs **piaia** *eat* and **briaia** *have* belong to a special class: present **pisna, brisna** etc., negative **priras, briras**."
+      }
+     ]
+    },
+    {
+     "id": "past-forms",
+     "heading": "Past forms",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Tuktan ba utla ra **pulan**.",
+         "The child **played** in the house."
+        ],
+        [
+         "Tuktan ba utla ra **puli kan**.",
+         "The child **was playing** in the house."
+        ],
+        [
+         "Tuktan ba utla ra **pulras kan**.",
+         "The child **didn't play/wasn't playing** in the house."
+        ],
+        [
+         "Tuktan ba utla ra **pulras**.",
+         "The child **didn't/doesn't play** in the house."
+        ],
+        [
+         "Mairin na inska **atkan**.",
+         "This woman **bought** fish."
+        ],
+        [
+         "Mairin na inska **atki kan**.",
+         "This woman **was buying** fish."
+        ],
+        [
+         "Mairin na inska **atkras kan**.",
+         "This woman **didn't buy/wasn't buying** fish."
+        ],
+        [
+         "Mairin na inska **atkras**.",
+         "This woman **didn't/doesn't buy** fish."
+        ],
+        [
+         "Jan kalila kum kum **kaikan**.",
+         "John **saw** some chickens."
+        ],
+        [
+         "Jan kalila kum kum **kaiki kan**.",
+         "John **could see** *(literally \"was seeing\")* some chickens."
+        ],
+        [
+         "Jan kalila kum sin **kaikras kan**.",
+         "John **didn't/couldn't** see any chickens."
+        ],
+        [
+         "Jan kalila kum sin **kaikras**.",
+         "John **didn't/doesn't** see any chickens."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Put in the past tense, using the imperfect if possible:"
+       ],
+       "items": [
+        {
+         "prompt": "Tuktan ba utla ra pulisa.",
+         "answer": "Tuktan ba utla ra puli kan."
+        },
+        {
+         "prompt": "Witin kalila kum kum brisa.",
+         "answer": "Witin kalila kum kum bri kan."
+        },
+        {
+         "prompt": "Aisiki inska want sa.",
+         "answer": "Aisiki inska want kan."
+        },
+        {
+         "prompt": "Yaptiki inska atkras sa.",
+         "answer": "Yaptiki inska atkras kan."
+        },
+        {
+         "prompt": "Witin inska want apia sa.",
+         "answer": "Witin inska want apia kan."
+        },
+        {
+         "prompt": "Witin tuktan ra kaikisa.",
+         "answer": "Witin tuktan ra kaiki kan."
+        },
+        {
+         "prompt": "Witin tuktan ra kaikras sa.",
+         "answer": "Witin tuktan ra kaikras kan."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "As for the past tense, for now we shall limit ourselves to the third person, which as we know ends in **-an** in most verbs: **pulan, atkan, kaikan** etc. This may be called the simple past. There is also a compound past tense, the imperfect, formed by placing the past tense of **kaia** (**kan** in the third person) after the *i*-participle: **pul*i kan*, atk*i kan*, kaik*i kan***."
+      },
+      {
+       "type": "note",
+       "text": "The *i*-form of verbs is already familiar to you as the base of the present tense of regular verbs, so if you remove the ending **-sa** from the present **puli*sa*** what you are left with is the verb's *i*-form: **puli**."
+      },
+      {
+       "type": "comment",
+       "text": "The imperfect can often be translated by *was playing, was buying* etc. (or by the imperfect tense in Spanish, French etc., if you know a Romance language: thus **puli kan** is equivalent to *jugaba, jouait* and so on). The imperfect usually expresses an ongoing activity whereas the simple past expresses a specific act."
+      },
+      {
+       "type": "comment",
+       "text": "The negative past is formed as you would now expect: the verb's *-ras*-form plus the past of **kaia** (**kan** in the third person): **pulras kan**. But once again, the auxiliary may be omitted: **pulras**."
+      },
+      {
+       "type": "note",
+       "text": "Compound *kaia*-verbs (**want kaia, nu kaia** etc.) form the past, as we would expect, using the past of **kaia**, e.g. **want kan** *wanted*, **nu kan** *knew*, **want apia kan** *didn't want* etc."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "briaia",
+     "pos": "v",
+     "gloss": "have",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "inska",
+     "pos": "n",
+     "gloss": "fish",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "kalila",
+     "pos": "n",
+     "gloss": "chicken",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "kalila wîna",
+     "pos": "cpd n",
+     "gloss": "chicken meat",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "laik kaia",
+     "pos": "cpd v",
+     "gloss": "like",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "naiwa",
+     "pos": "adv",
+     "gloss": "today",
+     "note": null,
+     "section": "go-come-know-and-want"
+    },
+    {
+     "term": "nu kaia",
+     "pos": "cpd v",
+     "gloss": "know",
+     "note": null,
+     "section": "go-come-know-and-want"
+    },
+    {
+     "term": "piaia",
+     "pos": "v",
+     "gloss": "eat",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "takaskaia",
+     "pos": "v",
+     "gloss": "stay",
+     "note": null,
+     "section": "the-negative"
+    },
+    {
+     "term": "want kaia",
+     "pos": "cpd v",
+     "gloss": "want",
+     "note": null,
+     "section": "go-come-know-and-want"
+    }
+   ],
+   "review": [
+    {
+     "english": "I am not going to school today.",
+     "target": "(Yang) naiwa skul ra waras (sna)."
+    },
+    {
+     "english": "Today I am staying at home with my mother.",
+     "target": "Naiwa utla ra yaptiki wal takaskisna."
+    },
+    {
+     "english": "The children went to school yesterday.",
+     "target": "Tuktan nani skul ra nahwala wan."
+    },
+    {
+     "english": "I am going to town.",
+     "target": "Tawan ra auna."
+    },
+    {
+     "english": "What do you want from the shop?",
+     "target": "Sap wina dia want sma?"
+    },
+    {
+     "english": "My father knew your father.",
+     "target": "Aisiki aisikam ra nu kan."
+    },
+    {
+     "english": "Do you like chicken?",
+     "target": "(Man) kalila wîna laik sma?"
+    },
+    {
+     "english": "Where are you going to cook the food?",
+     "target": "Plun ba anira piakaisma ki?"
+    },
+    {
+     "english": "I don't know.",
+     "target": "Nu apia sna."
+    },
+    {
+     "english": "He didn't eat the fish.",
+     "target": "Inska ba priras kan."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 8",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_8&oldid=4662188",
+    "revid": 4662188,
+    "timestamp": "2026-08-19T20:34:00Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-9",
+   "number": 9,
+   "title": "Wan skulka",
+   "titleEn": "Our school",
+   "sections": [
+    {
+     "id": "the-ka-ligature-after-demonstratives",
+     "heading": "The *-ka* ligature after demonstratives",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Naha **yabalka** anira auya?",
+         "Where does this **road** go?"
+        ],
+        [
+         "Nu apia sna. Tawan kum kaikisna. Naha **tawanka** sirpi pali sa.",
+         "I don't know. I see a village. This **village** is very small."
+        ],
+        [
+         "Naha **tawanka** ra sap kum baman bara sa. Nahara sa.",
+         "There is only one shop in this **village**. Here it is."
+        ],
+        [
+         "Naha **sapka** tara apia sa. Sirpi sa.",
+         "This **shop** is not big. It is small."
+        ],
+        [
+         "Skul kum bara sa. Naha **skulka** ra dia bara sa?",
+         "There is a school. What is there in this **school**?"
+        ],
+        [
+         "Naha **durka**, naha **rumka**, baha **tibilka** nani, baha **windarka** an naha **bukka** nani sut bara sa.",
+         "There is this **door**, this **room**, those **tables**, that **window** and all these **books**."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Change these sentences by incorporating **naha** or **baha**:"
+       ],
+       "items": [
+        {
+         "prompt": "Rum ba sirpi sa. (baha)",
+         "answer": "Baha rumka sirpi sa."
+        },
+        {
+         "prompt": "Witin tawan ra sa. (naha)",
+         "answer": "Witin naha tawanka ra sa."
+        },
+        {
+         "prompt": "Sap ba kaikisma ki? (baha)",
+         "answer": "Baha sapka kaikisma ki?"
+        },
+        {
+         "prompt": "Tibil ba tara pali sa. (naha)",
+         "answer": "Naha tibilka tara pali sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "When **naha** *this (these)* or **baha** *that (those)* is placed in front of these nouns, **-ka** is added:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**buk**",
+         "**→**",
+         "**(naha) buk*ka***"
+        ],
+        [
+         "**dur**",
+         "**→**",
+         "**(naha) dur*ka***"
+        ],
+        [
+         "**rum**",
+         "**→**",
+         "**(naha) rum*ka***"
+        ],
+        [
+         "**sap**",
+         "**→**",
+         "**(naha) sap*ka***"
+        ],
+        [
+         "**skul**",
+         "**→**",
+         "**(naha) skul*ka***"
+        ],
+        [
+         "**tawan**",
+         "**→**",
+         "**(naha) tawan*ka***"
+        ],
+        [
+         "**tibil**",
+         "**→**",
+         "**(naha) tibil*ka***"
+        ],
+        [
+         "**yabal**",
+         "**→**",
+         "**(naha) yabal*ka***"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "We will call this **-ka** suffix a *ligature*, that is, a \"linking form\", because the main function of the ligature is to link the noun to a preceding word (**naha** or **baha** in this case)."
+      },
+      {
+       "type": "note",
+       "text": "Although the above definition is true of most uses of ligatures, it is also possible for a noun with ligature to be used without anything preceding it, e.g. **bukka**. In this case, the ligature seems to make the phrase more definite: **bukka ba** *the book* (also **buk ba**)."
+      }
+     ]
+    },
+    {
+     "id": "rules-for-adding-ka",
+     "heading": "Rules for adding **-ka**",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Miskitu** kum kum Inglis bila aisisa, kuna naha **Miskituka** nani Inglis bila nu apia sa.",
+         "Some **Miskitos** speak English, but these **Miskitos** do not know English."
+        ],
+        [
+         "**Yapti** wala nani ba inska atkisa, kuna baha **yaptika** inska laik apia sa.",
+         "The other **mothers** buy fish, but that **mother** does not like fish."
+        ],
+        [
+         "**Kalila** wîna auhni pali sa, kuna witin nani naha **kalilka** piras kan.",
+         "**Chicken** (meat) is very tasty, but they did not eat this **chicken**."
+        ],
+        [
+         "**Tiara** kum kum lalah briras, bara baha **tiarka** nani dia muni wark plikras sa ki?",
+         "Some **young women** have no money, so why don't those **young women** look for work?"
+        ],
+        [
+         "**Waitna** kum kaikisna. Baha **waitnika** lalah makabisa.",
+         "I see a **man**. That **man** is asking for money."
+        ],
+        [
+         "**Aisa** kum utla ra balan. Yang baha **aisika** nu sna.",
+         "A **father** came to the house. I know that **father**."
+        ],
+        [
+         "Yabal ra **mairin** kum an **tuktan** kum bara sa. Naha **mairka** an naha **tuktika** plun makabisa.",
+         "There is a **woman** and a **child** on the road. This **woman** and this **child** are asking for food."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Say **naha** instead of **na**, or **baha** instead of **ba**; make all necessary changes:"
+       ],
+       "items": [
+        {
+         "prompt": "aisa na",
+         "answer": "naha aisika"
+        },
+        {
+         "prompt": "kalila na",
+         "answer": "naha kalilka"
+        },
+        {
+         "prompt": "mairin na",
+         "answer": "naha mairka"
+        },
+        {
+         "prompt": "mangu ba",
+         "answer": "baha manguka"
+        },
+        {
+         "prompt": "tiara ba",
+         "answer": "baha tiarka"
+        },
+        {
+         "prompt": "tuktan ba",
+         "answer": "baha tuktika"
+        },
+        {
+         "prompt": "waitna na",
+         "answer": "naha waitnika"
+        },
+        {
+         "prompt": "yapti ba",
+         "answer": "baha yaptika"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "In most cases the ligature **-ka** is added directly to the noun without any further changes: see the examples above, in which the noun ends in a consonant."
+      },
+      {
+       "type": "comment",
+       "text": "This is also true when the noun ends in an *i* or a *u*, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**Miriki**",
+         "**→**",
+         "**naha Miriki*ka***"
+        ],
+        [
+         "**yapti**",
+         "**→**",
+         "**naha yapti*ka***"
+        ],
+        [
+         "**Miskitu**",
+         "**→**",
+         "**naha Miskitu*ka***"
+        ],
+        [
+         "**mangu**",
+         "**→**",
+         "**naha mangu*ka***"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "If the noun ends in an *a* preceded by *one consonant*, the *a* usually disappears when **-ka** is added, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**kalila**",
+         "**→**",
+         "**naha kalil*ka***"
+        ],
+        [
+         "**tiara**",
+         "**→**",
+         "**naha tiar*ka***"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Otherwise, the *a* changes to *i* when **-ka** is added, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**waitna**",
+         "**→**",
+         "**naha waitn*ika***"
+        ],
+        [
+         "**aisa**",
+         "**→**",
+         "**naha ais*ika***"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**Mairin** and **tuktan** are exceptions: in the form without ligature they end in an *n*."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**mairi*n***",
+         "**→**",
+         "**naha mair*ka***"
+        ],
+        [
+         "**tukta*n***",
+         "**→**",
+         "**naha tukt*ika***"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "other-uses-of-ligature",
+     "heading": "Other uses of ligature",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Ani **bukka** want sma?",
+         "Which **book** do you want?"
+        ],
+        [
+         "Witin ra ani **kalilka** ikaisa ki?",
+         "Which **chicken** are they going to kill?"
+        ],
+        [
+         "Ai **rumka** ra yapan.",
+         "She slept in her **room**."
+        ],
+        [
+         "Ai **yaptika** inska laik apia sa.",
+         "Her **mother** doesn't like fish."
+        ],
+        [
+         "Yawan wan **skulka** Inglis lan takan.",
+         "We learnt English in our **school**."
+        ],
+        [
+         "Witin **skul durka** ba **dur kîka** ba wal kwakan.",
+         "He opened the **school door** with the **key to the door**."
+        ],
+        [
+         "**Yapaia rumka** ra krikri kum bara kan.",
+         "There was a bed in the **bedroom**."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Insert the word given into the sentences, making all necessary changes:"
+       ],
+       "items": [
+        {
+         "prompt": "Yang yapti ba nu sna. (ai)",
+         "answer": "Yang ai yaptika ba nu sna."
+        },
+        {
+         "prompt": "Aisa ba naiwa aula. (wan)",
+         "answer": "Wan aisika ba naiwa aula."
+        },
+        {
+         "prompt": "Mangu kum want sma ki? (ani)",
+         "answer": "Ani manguka want sma ki?"
+        },
+        {
+         "prompt": "Krikri ba sirpi sa. (naha)",
+         "answer": "Naha krikrika ba sirpi sa."
+        },
+        {
+         "prompt": "Kî ba brisma ki? (utla)",
+         "answer": "Utla kîka brisma ki?"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Other attributive elements besides the demonstratives **naha** and **baha** which precede the noun also require ligature, such as the question-word **ani** when it means \"which\" (you have already learnt how to use **ani** when it means \"where\"):"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**skul**",
+         "**→**",
+         "**ani skul*ka*?** *which school?*"
+        ],
+        [
+         "**kalila**",
+         "**→**",
+         "**ani kalil*ka*?** *which chicken?*"
+        ],
+        [
+         "**tuktan**",
+         "**→**",
+         "**ani tukt*ika*?** *which child?*"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**ai** *his, her, their* and **wan** *our (inclusive: your and my*):"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**sap**",
+         "**→**",
+         "**ai sap*ka*?** *his/her/their shop*"
+        ],
+        [
+         "**yapti**",
+         "**→**",
+         "**ai yapti*ka*** *his/her/their mother*"
+        ],
+        [
+         "**skul**",
+         "**→**",
+         "**wan skul*ka*** *our (inc.) school*"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "or any element that precedes a noun to form a compound-noun-like expression, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**dur**",
+         "**→**",
+         "**skul dur*ka*** *school door*"
+        ],
+        [
+         "**kî**",
+         "**→**",
+         "**dur kî*ka*** *door key, key of the door*"
+        ],
+        [
+         "**skul**",
+         "**→**",
+         "**Miskitu bila skul*ka*** *Miskito language school*"
+        ],
+        [
+         "**rum**",
+         "**→**",
+         "**yapaia rum*ka*** *sleeping room, bedroom*"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "the-genitive-construction",
+     "heading": "The genitive construction",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Maria skulka** ra Miskitu bila lan takisa.",
+         "They learn Miskito in **Maria's school**."
+        ],
+        [
+         "Nahwala **Jan yaptika** kalila kum ikan.",
+         "**John's mother** killed a chicken yesterday."
+        ],
+        [
+         "**Aisiki durka** kwakaisna.",
+         "I will open **my father's door**."
+        ],
+        [
+         "**Tuktan krikrika** ba sirpi pali sa.",
+         "The **child's bed** is very small."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Ask where things or people are, following this pattern:",
+        "**A B kum brisa. → A B-ka ba anira sa?**"
+       ],
+       "items": [
+        {
+         "prompt": "Luisa buk kum brisa.",
+         "answer": "Luisa bukka ba anira sa?"
+        },
+        {
+         "prompt": "Jan aisa kum brisa.",
+         "answer": "Jan aisika ba anira sa?"
+        },
+        {
+         "prompt": "Tuktan nani ba yul kum brisa.",
+         "answer": "Tuktan nani yulka ba anira sa?"
+        },
+        {
+         "prompt": "Naha waitnika ba krikri kum brisa.",
+         "answer": "Naha waitnika krikrika ba anira sa?"
+        },
+        {
+         "prompt": "Baha tawanka ba sap kum brisa.",
+         "answer": "Baha tawanka sapka ba anira sa?"
+        },
+        {
+         "prompt": "Wan yaptika tawanka ba skul kum brisa.",
+         "answer": "Wan yaptika tawanka skulka anira sa?"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Furthermore, any noun phrase placed in front of another noun with ligature may be interpreted as a genitive, i.e. a \"possessor\" of the following noun, as in these examples:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**Maria + skul**",
+         "**→**",
+         "**Maria skul*ka*** *Maria's school*"
+        ],
+        [
+         "**Jan + yapti**",
+         "**→**",
+         "**Jan yapti*ka*** *John's mother*"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ai",
+     "pos": "",
+     "gloss": "his, her",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "aisa",
+     "pos": "n",
+     "gloss": "father",
+     "note": null,
+     "section": "rules-for-adding-ka"
+    },
+    {
+     "term": "ani",
+     "pos": "det",
+     "gloss": "which",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "baha",
+     "pos": "det",
+     "gloss": "that",
+     "note": null,
+     "section": "the-ka-ligature-after-demonstratives"
+    },
+    {
+     "term": "ikaia",
+     "pos": "v",
+     "gloss": "kill",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "kî",
+     "pos": "n",
+     "gloss": "key",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "krikri",
+     "pos": "n",
+     "gloss": "bed",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "kwakaia",
+     "pos": "v",
+     "gloss": "open",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "naha",
+     "pos": "det",
+     "gloss": "this",
+     "note": null,
+     "section": "the-ka-ligature-after-demonstratives"
+    },
+    {
+     "term": "tiara",
+     "pos": "n",
+     "gloss": "young woman",
+     "note": null,
+     "section": "rules-for-adding-ka"
+    },
+    {
+     "term": "wan",
+     "pos": "",
+     "gloss": "our (inclusive)",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "yapaia",
+     "pos": "v",
+     "gloss": "sleep",
+     "note": null,
+     "section": "other-uses-of-ligature"
+    },
+    {
+     "term": "yapti",
+     "pos": "n",
+     "gloss": "mother",
+     "note": null,
+     "section": "rules-for-adding-ka"
+    }
+   ],
+   "review": [
+    {
+     "english": "Has he got a bed? Yes, he is sleeping in his bed now.",
+     "target": "Witin krikri kum brisa ki? Au, ai krikrika ra nanara yapisa."
+    },
+    {
+     "english": "What work do these young women want?",
+     "target": "Naha tiarka nani ba ani warkka want sa ki?"
+    },
+    {
+     "english": "First we'll listen to the women of the village and afterwards to the men of the village.",
+     "target": "Yawan taura tawan ba mairka nani ba ra walaisa, ningkara tawan ba tawan ba waitnika nani ba ra."
+    },
+    {
+     "english": "Those children are very poor, they don't have food; who is going to help (them)?",
+     "target": "Baha tuktika nani ba umpira pali sa, plun briras (sa); ya hilp munaisa?"
+    },
+    {
+     "english": "On this road the windows of the houses are small.",
+     "target": "Naha yabalka ra utla nani ba windarka nani ba sirpi sa."
+    },
+    {
+     "english": "All those Miskitos stayed in this school and learnt well.",
+     "target": "Baha Miskituka nani sut naha skulka ra takaskan bara pain lan takan."
+    },
+    {
+     "english": "Which door did Karla's mother open?",
+     "target": "Karla yaptika ba ani durka kwakan?"
+    },
+    {
+     "english": "Yesterday John's father killed all our chickens.",
+     "target": "Nahwala Jan aisika wan kalilka nani sut ikan."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 9",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_9&oldid=4662189",
+    "revid": 4662189,
+    "timestamp": "2026-08-19T20:34:28Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "miskito-10",
+   "number": 10,
+   "title": "Miskitu aisi banghwisna",
+   "titleEn": "We speak Miskito",
+   "sections": [
+    {
+     "id": "plural-personal-pronouns",
+     "heading": "Plural personal pronouns",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "**Yang** utla kum **brisna**.",
+         "**I have** a house."
+        ],
+        [
+         "**Yang nani** utla kum **brisna**.",
+         "**We *(exc.)* have** a house."
+        ],
+        [
+         "**Man** Miskitu **aisisma**.",
+         "**You *(sg.)* speak** Miskito."
+        ],
+        [
+         "**Man nani** Miskitu **aisisma**.",
+         "**You *(pl.)* speak** Miskito."
+        ],
+        [
+         "**Witin** Inglis bila **lan takisa**.",
+         "**She/He is learning** English."
+        ],
+        [
+         "**Witin nani** Inglis bila **lan takisa**.",
+         "**They are learning** English."
+        ],
+        [
+         "**Yawan** Inglis bila **lan takisa**.",
+         "**We *(inc.)* are learning** English."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "What do these mean?"
+       ],
+       "items": [
+        {
+         "prompt": "Man nani Miskitu aisisma ki?",
+         "answer": "Do you (plural) speak Miskito?"
+        },
+        {
+         "prompt": "Yang nani krikri ra auna.",
+         "answer": "We (exclusive) are going to bed."
+        },
+        {
+         "prompt": "Witin nani dia want sa ki?",
+         "answer": "What do they want?"
+        },
+        {
+         "prompt": "Man nani dur ba ahkia kwakwaisma?",
+         "answer": "When are you (pl.) going to open the door?"
+        },
+        {
+         "prompt": "Yang nani dur ba yauhka kwakwaisna, bara man nani dimaisma.",
+         "answer": "We will open the door tomorrow, and then you will come in."
+        },
+        {
+         "prompt": "Witin nani naha tiarka nani ra dia muni ikan?",
+         "answer": "Why did they kill these youths?"
+        },
+        {
+         "prompt": "Yang nani nu apia sna.",
+         "answer": "We don't know."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Most plural personal pronouns are simply formed by placing **nani** after the singular pronoun, as we have already seen in the case of **witin** *she, he*, **witin nani** *they*. Thus **man** *you* (talking to one person), **man nani** *you* (talking to more than one person)."
+      },
+      {
+       "type": "comment",
+       "text": "So also with **yang**, but **yang nani** expresses \"we\" in the exclusive sense of \"I and these other people (but not you)\". We have already learnt that inclusive \"we\", i.e. when also including the person addressed, is **yawan**. In a sense, then, we may say that there are seven \"persons\" in Miskito, as follows:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "singular",
+         "",
+         "plural"
+        ],
+        [
+         "1 inclusive",
+         "—",
+         "",
+         "**yawan**"
+        ],
+        [
+         "1 exclusive",
+         "**yang**",
+         "",
+         "**yang nani**"
+        ],
+        [
+         "2",
+         "**man**",
+         "",
+         "**man nani**"
+        ],
+        [
+         "3",
+         "**witin**",
+         "",
+         "**witin nani**"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "In fact we also sometimes encounter **yawan nani**, apparently to emphasise the notion of plurality, as in the sentence: **Yawan nani sut ba Miskitu nani sa** *We are all Miskitos* (i.e. including you)."
+      },
+      {
+       "type": "comment",
+       "text": "There are no special plural verb forms. The form for each singular person is also used for the corresponding plural person, e.g. in the present **-isna** for \"I\" and \"we (exc.)\", **-isma** for \"you\" both singular and plural, and (as you already know) **-isa** for \"she, he\" or \"they\". As you also already know, **yawan** takes the same verb form as the third person. So for example the full present tense of **aisaia** *to speak* is as follows:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "singular",
+         "",
+         "plural"
+        ],
+        [
+         "1 inclusive",
+         "—",
+         "",
+         "**yawan aisisa**"
+        ],
+        [
+         "1 exclusive",
+         "**yang aisisna**",
+         "",
+         "**yang nani aisisna**"
+        ],
+        [
+         "2",
+         "**man aisisma**",
+         "",
+         "**man nani aisisma**"
+        ],
+        [
+         "3",
+         "**witin aisisa**",
+         "",
+         "**witin nani aisisa**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "These principles apply to all verbs in all tenses."
+      }
+     ]
+    },
+    {
+     "id": "banghwaia",
+     "heading": "*Banghwaia*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Miskitu aisisna.",
+         "I speak Miskito."
+        ],
+        [
+         "Miskitu **aisi banghwisna**.",
+         "**We (exc.) speak** Miskito."
+        ],
+        [
+         "Dia daukisma ki?",
+         "What are you (sg.) doing?"
+        ],
+        [
+         "Dia **dauki banghwisma** ki?",
+         "What **are you (pl.) doing**?"
+        ],
+        [
+         "Utla kum brisa.",
+         "She/He has a house."
+        ],
+        [
+         "Utla kum **bri banghwisa**.",
+         "**They have** a house."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "If it is possible to use **banghwaia**, use it and omit the superfluous pronoun."
+       ],
+       "items": [
+        {
+         "prompt": "Witin nani yang nani wal aisisa.",
+         "answer": "Yang nani wal aisi banghwisa."
+        },
+        {
+         "prompt": "Man nani yang nani wal aisisma.",
+         "answer": "Yang nani wal aisi banghwisma."
+        },
+        {
+         "prompt": "Yang nani man nani wal aisisna.",
+         "answer": "Man nani wal aisi banghwisna."
+        },
+        {
+         "prompt": "Yawan dia daukaisa ki?",
+         "answer": "Yawan dia daukaisa ki?"
+        },
+        {
+         "prompt": "Yang nani dia daukaisna ki?",
+         "answer": "Dia dauki banghwaisna ki?"
+        },
+        {
+         "prompt": "Yang nani inska want sna.",
+         "answer": "Yang nani inska want sna."
+        },
+        {
+         "prompt": "Man nani sin inska want sma ki?",
+         "answer": "Man nani sin inska want sma ki?"
+        },
+        {
+         "prompt": "Au, yang nani sin.",
+         "answer": "Au, yang nani sin."
+        },
+        {
+         "prompt": "Yawan sut inska want sa.",
+         "answer": "Yawan sut inska want sa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Sometimes the subject is omitted in Miskito sentences, the person of the subject being indicated by the verb, e.g. **Miskitu aisisna** *(I) speak Miskito*. In such cases it is possible to indicate that the subject is plural (e.g. \"we\", not \"I\") using a different procedure: the auxiliary verb **banghwaia**. This auxiliary serves simply to indicate that the subject of the main verb is plural. When thus used, **banghwaia** takes whatever ending you would expect the verb to take depending on the person, tense etc. The main verb precedes **bangwaia** and adopts the invariable *i*-form. For example, the present tense of **aisaia** can also be given as follows (omitting the subject pronouns):"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "singular",
+         "",
+         "plural"
+        ],
+        [
+         "1 exclusive",
+         "**ais*isna***",
+         "",
+         "**ais*i* banghw*isna***"
+        ],
+        [
+         "2",
+         "**ais*isma***",
+         "",
+         "**ais*i* banghw*isma***"
+        ],
+        [
+         "3",
+         "**ais*isa***",
+         "",
+         "**ais*i* banghw*isa***"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "In Miskito auxiliary verbs always follow the main verb."
+      },
+      {
+       "type": "comment",
+       "text": "So also:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "singular",
+         "",
+         "plural"
+        ],
+        [
+         "Present (third person)",
+         "**dauk*isa***",
+         "",
+         "**dauk*i* banghw*isa***",
+         "*make(s), is/are making*"
+        ],
+        [
+         "Future (third person)",
+         "**dauk*aisa***",
+         "",
+         "**dauk*i* banghw*aisa***",
+         "*will make, is/are going to make*"
+        ],
+        [
+         "Past (third person)",
+         "**dauk*an***",
+         "",
+         "**dauk*i* banghw*an***",
+         "*made*"
+        ],
+        [
+         "Negative",
+         "**dauk*ras***",
+         "",
+         "**dauk*i* banghw*ras***",
+         "*doesn't/don't make, isn't/aren't making* etc."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "and even with compound tenses, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "singular",
+         "",
+         "plural"
+        ],
+        [
+         "Imperfect (third person)",
+         "**dauk*i kan***",
+         "",
+         "**dauk*i* banghw*i kan***",
+         "*was/were making*"
+        ],
+        [
+         "Negative past (third person)",
+         "**dauk*ras kan***",
+         "",
+         "**dauk*i* banghw*ras kan***",
+         "*didn't make, wasn't/weren't making*"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Observe the order of auxiliaries in such cases."
+      },
+      {
+       "type": "note",
+       "text": "The verb **kaia** *to be* does not have an *i*-form."
+      }
+     ]
+    },
+    {
+     "id": "a-verbs-and-i-verbs",
+     "heading": "*A*-verbs and *i*-verbs",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Witin dia **daukisa**?",
+         "What is she doing?"
+        ],
+        [
+         "Witin nani dia **dauki** banghwisa?",
+         "What are they doing?"
+        ],
+        [
+         "Witin dia **daukan**?",
+         "What did she do?"
+        ],
+        [
+         "Witin diara kum sin **daukras**.",
+         "She isn't doing (didn't do) anything."
+        ],
+        [
+         "Man dia **daukaia** want sma?",
+         "What are do you want to do?"
+        ],
+        [
+         "Witin Miskitu **aisisa**.",
+         "He is speaking Miskito."
+        ],
+        [
+         "Witin nani Miskitu **aisi** banghwisa.",
+         "They are speaking Miskito."
+        ],
+        [
+         "Witin Miskitu **aisan**.",
+         "He spoke Miskito."
+        ],
+        [
+         "Witin Miskitu **aisaras**.",
+         "He didn't speak Miskito."
+        ],
+        [
+         "Man Miskitu **aisaia** want sma?",
+         "Do you want to speak Miskito?"
+        ],
+        [
+         "Witin yul kum **brisa**.",
+         "She has a dog."
+        ],
+        [
+         "Witin nani yul kum **bri** banghwisa.",
+         "They have a dog."
+        ],
+        [
+         "Witin yul kum **brin**.",
+         "She had a dog."
+        ],
+        [
+         "Witin daiwan nani **briras**.",
+         "She doesn't have any animals."
+        ],
+        [
+         "Man yul kum **briaia** want sma?",
+         "Do you want to have a dog?"
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Complete the sentence using the right form of the verb given."
+       ],
+       "items": [
+        {
+         "prompt": "Man nani Miskitu __________? (aisaia)",
+         "answer": "Man nani Miskitu aisisma?"
+        },
+        {
+         "prompt": "Apia, yang nani Miskitu __________. (aisaia)",
+         "answer": "Apia, yang nani Miskitu aisaras."
+        },
+        {
+         "prompt": "Tuktiki nani ba Miskitu __________ banghwisa. (aisaia)",
+         "answer": "Tuktiki nani ba Miskitu aisi banghwisa."
+        },
+        {
+         "prompt": "Aisikam Bilwi ra naiwa __________ ki? (waia)",
+         "answer": "Aisikam Bilwi ra naiwa auya ki?"
+        },
+        {
+         "prompt": "Apia, witin naiwa __________. (waia)",
+         "answer": "Apia, witin naiwa waras."
+        },
+        {
+         "prompt": "Nahwala __________. (waia)",
+         "answer": "Nahwala wan."
+        },
+        {
+         "prompt": "Baha waitnika nani ba sin witin wal __________ banghwan. (waia)",
+         "answer": "Baha waitnika nani ba sin witin wal wi banghwan."
+        },
+        {
+         "prompt": "Yauhka man dia __________? (piaia)",
+         "answer": "Yauhka man dia piaisma?"
+        },
+        {
+         "prompt": "Nu apia sna. Yang diara kum sin __________. (briaia)",
+         "answer": "Nu apia sna. Yang diara kum sin briras."
+        },
+        {
+         "prompt": "Yang nahwala mangu kum kum __________. (piaia)",
+         "answer": "Yang nahwala mangu kum kum pin."
+        },
+        {
+         "prompt": "Baha tiarka nani ba plun __________ ki? (briaia)",
+         "answer": "Baha tiarka nani ba plun brisa ki?"
+        },
+        {
+         "prompt": "Au, witin nani plun __________ banghwisa. (piaia)",
+         "answer": "Au, witin nani plun pi banghwisa."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Most Miskito verbs have stems ending in a consonant, but a few verb stems end in an *a* or a *i* and these display some irregularities in the way the verb endings are added. As far as the verb forms you have studied so far are concerned, the following table summarises these. Only third person forms are shown, but the first and second forms can be deduced from these straightforwardly (e.g. like **brisa** *she/he has*, so also **brisna** *I have* and **brisma** *you have*, etc.)."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "",
+         "consonant stems: *dauk-*",
+         "",
+         "*a*-stems: *aisa-*",
+         "",
+         "*i*-stems: *bri-*"
+        ],
+        [
+         "infinitive",
+         "**daukaia**",
+         "",
+         "**aisaia**",
+         "",
+         "**briaia**"
+        ],
+        [
+         "*i*-participle",
+         "**dauki**",
+         "",
+         "**aisi**",
+         "",
+         "**bri**"
+        ],
+        [
+         "present",
+         "**daukisa**",
+         "",
+         "**aisisa**",
+         "",
+         "**brisa**"
+        ],
+        [
+         "future",
+         "**daukaisa**",
+         "",
+         "**aisaisa**",
+         "",
+         "**briaisa**"
+        ],
+        [
+         "past",
+         "**daukan**",
+         "",
+         "**aisan**",
+         "",
+         "**brin**"
+        ],
+        [
+         "negative",
+         "**daukras**",
+         "",
+         "**aisaras**",
+         "",
+         "**briras**"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The full stem of each type of verb is best perceived in the negative, where **-ras** is always added directly to the stem. The final *a* of *a*-stems merges into the ending and disappears with endings that begin with an *a* or an *i*, such as the infinitive **-aia**, the participle **-i**, the present **-isa**, the future **-aisa** and so on. In the past (third person), **-n** is added to the stem (or the stem-final *a* merges into the ending **-an**, if you prefer to look at it that way). The final *i* of *i*-stems merges into endings that begin with an *i* (but the *i* is retained before other endings); in the past, **-n** (not **-an**) is added to the stem."
+      },
+      {
+       "type": "comment",
+       "text": "Only a very small number of verb belong to the *a*- and *i*-classes. The most common ones are:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**aisa-** *speak* / **wa-** *go*",
+         "",
+         "**bri-** *have* / **di-** *drink* / **pi-** *eat* / **swi-** *leave, let, forget* / **wi-** *say*"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Notice that **waia** *to go* and **wiaia** *to say* have identical *i*-forms: **wi**. They also have similar present tenses (e.g. **wisna** *I go* or *I say*), but for \"I go\" it is more usual to find the irregular form **auna**, which you already know."
+      }
+     ]
+    },
+    {
+     "id": "the-a-or-ya-ligature",
+     "heading": "The *-a* or *-ya* ligature",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Nahara dus ailal bara sa.",
+         "There are many trees here."
+        ],
+        [
+         "Naha **dusa** yakwra pali sa.",
+         "This tree is very high."
+        ],
+        [
+         "Utla ra yul kum bara sa.",
+         "There is a dog in the house."
+        ],
+        [
+         "Baha **yula** sirpi sa.",
+         "That dog is small."
+        ],
+        [
+         "Tasba ra walpa ailal bara sa.",
+         "There are many stones on the ground."
+        ],
+        [
+         "Naha **tasbaya** ra Miskitu aisisa.",
+         "In this land [they] speak Miskito (i.e. Miskito is spoken)."
+        ],
+        [
+         "Baha **walpaya** nani dia muni awala ra sa?",
+         "Why are those stones in the river? (What are those stones doing in the river?)"
+        ],
+        [
+         "Naha awalka ra li ailal bara sa.",
+         "There is a lot of water in this river."
+        ],
+        [
+         "Yawan naha awalka **laya** diaisa.",
+         "We will drink the water of this river."
+        ]
+       ]
+      },
+      {
+       "type": "exercise",
+       "instructions": [
+        "Follow this example: * Maria buk kum brisa. (pain sa) → * Maria bukka pain sa."
+       ],
+       "items": [
+        {
+         "prompt": "Jan tibil kum brisa. (tara sa)",
+         "answer": "Jan tibilka tara sa."
+        },
+        {
+         "prompt": "Karla yul kum brisa. (sirpi sa)",
+         "answer": "Karla yula sirpi sa."
+        },
+        {
+         "prompt": "Yabal ba walpa kum kum brisa. (ailal)",
+         "answer": "Yabal walpaya nani ba ailal sa."
+        },
+        {
+         "prompt": "Awala ba li brisa. (tawan tuktika nani ba di banghwan)",
+         "answer": "Tawan tuktika nani ba awala laya ba di banghwan."
+        },
+        {
+         "prompt": "Yawan tasba brisa. (yawan iwras kan)",
+         "answer": "Yawan wan tasbaya ra iwras kan."
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "There are a few nouns which suffix **-a** rather than **-ka** as a ligature:"
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**dus**",
+         "**→**",
+         "**naha dus*a***"
+        ],
+        [
+         "**yul**",
+         "**→**",
+         "**naha yul*a***"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "and also some which suffix **-ya**, e.g."
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": null,
+       "rows": [
+        [
+         "**tasba**",
+         "**→**",
+         "**naha tasba*ya***"
+        ],
+        [
+         "**walpa**",
+         "**→**",
+         "**naha walpa*ya***"
+        ],
+        [
+         "**li**",
+         "**→**",
+         "**naha la*ya***"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Notice the irregularity in **li** *water*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ailal",
+     "pos": "quan",
+     "gloss": "much, many",
+     "note": null,
+     "section": "the-a-or-ya-ligature"
+    },
+    {
+     "term": "awala",
+     "pos": "n",
+     "gloss": "river",
+     "note": null,
+     "section": "the-a-or-ya-ligature"
+    },
+    {
+     "term": "banghwaia",
+     "pos": "plural auxiliary",
+     "gloss": "",
+     "note": null,
+     "section": "banghwaia"
+    },
+    {
+     "term": "dama",
+     "pos": "n",
+     "gloss": "old man",
+     "note": null,
+     "section": "vocabulary-and-reading"
+    },
+    {
+     "term": "diaia",
+     "pos": "v",
+     "gloss": "to drink",
+     "note": null,
+     "section": "a-verbs-and-i-verbs"
+    },
+    {
+     "term": "dus",
+     "pos": "n",
+     "gloss": "tree",
+     "note": "lig. **-a**",
+     "section": "the-a-or-ya-ligature"
+    },
+    {
+     "term": "lalah",
+     "pos": "n",
+     "gloss": "cordoba, dollar, money",
+     "note": null,
+     "section": "vocabulary-and-reading"
+    },
+    {
+     "term": "li",
+     "pos": "n",
+     "gloss": "water",
+     "note": "lig. **laya**",
+     "section": "the-a-or-ya-ligature"
+    },
+    {
+     "term": "man nani",
+     "pos": "pron",
+     "gloss": "you (plural)",
+     "note": null,
+     "section": "plural-personal-pronouns"
+    },
+    {
+     "term": "swiaia",
+     "pos": "v",
+     "gloss": "to leave, to let, to forget",
+     "note": null,
+     "section": "a-verbs-and-i-verbs"
+    },
+    {
+     "term": "wahma",
+     "pos": "n",
+     "gloss": "young man, youth",
+     "note": null,
+     "section": "vocabulary-and-reading"
+    },
+    {
+     "term": "wâl",
+     "pos": "quan",
+     "gloss": "two",
+     "note": null,
+     "section": "vocabulary-and-reading"
+    },
+    {
+     "term": "wiaia",
+     "pos": "v",
+     "gloss": "to say",
+     "note": null,
+     "section": "a-verbs-and-i-verbs"
+    },
+    {
+     "term": "witin nani",
+     "pos": "pron",
+     "gloss": "they",
+     "note": null,
+     "section": "plural-personal-pronouns"
+    },
+    {
+     "term": "yakwra",
+     "pos": "adj",
+     "gloss": "tall, high",
+     "note": null,
+     "section": "the-a-or-ya-ligature"
+    },
+    {
+     "term": "yang nani",
+     "pos": "pron",
+     "gloss": "we (exclusive)",
+     "note": null,
+     "section": "plural-personal-pronouns"
+    },
+    {
+     "term": "yumhpa",
+     "pos": "quan",
+     "gloss": "three",
+     "note": null,
+     "section": "vocabulary-and-reading"
+    }
+   ],
+   "review": [],
+   "readings": [
+    {
+     "type": "reading",
+     "title": "MISKITU YUMHPA",
+     "target": [
+      "Wahma wâl wark plikaia want kan, bara witin nani utla wina taki banghwan. Naha wahmika nani ba plun bri banghwras kan. Wahma kum lalah yumhpa baman bri kan. Wahma wala ba sin lalah yumhpa bri kan.",
+      "Wahma wâl na yabal ra dama kum kaiki banghwan, bara witin wal aisi banghwan.",
+      "\"Anira auma ki?\" wi banghwan.",
+      "\"Yang wark plikisna\" win.",
+      "\"Yang nani sin wark plikisna. Man wal wi banghwaisna.\""
+     ],
+     "english": [
+      "THREE MISKITOS",
+      "Two young men wanted to look for work, and so they left home. These young men didn't have any food. One young man only had three cordobas. The other had three cordobas too.",
+      "These two young men saw an old man on the road, and they spoke with him.",
+      "\"Where are you going?\" they said.",
+      "\"I am looking for work,\" he said.",
+      "\"We are looking for work too. We will go with you.\""
+     ],
+     "questions": [
+      {
+       "question": "Wahma wâl ba dia daukaia want kan?",
+       "answer": "Witin nani wark plikaia want kan."
+      },
+      {
+       "question": "Plun bri banghwi kan?",
+       "answer": "Apia, plun bri banghwras kan."
+      },
+      {
+       "question": "Lalah bri banghwi kan?",
+       "answer": "Au, lalah yumhpa bri kan."
+      },
+      {
+       "question": "Dama kum anira kaiki banghwan?",
+       "answer": "Yabal ra kaiki banghwan."
+      },
+      {
+       "question": "Dama ba dia dauki kan?",
+       "answer": "Witin sin wark pliki kan."
+      }
+     ]
+    }
+   ],
+   "source": {
+    "work": "Miskitu Aisas! (Wikibooks)",
+    "page": "Miskito/Lesson 10",
+    "url": "https://en.wikibooks.org/w/index.php?title=Miskito/Lesson_10&oldid=4662192",
+    "revid": 4662192,
+    "timestamp": "2026-08-19T20:35:35Z",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

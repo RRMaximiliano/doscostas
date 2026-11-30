@@ -1,0 +1,2497 @@
+{
+ "language": "nawat",
+ "name": "Nawat",
+ "autonym": "Nawat",
+ "courseSource": {
+  "title": "Nawat grammar (Wikipedia)",
+  "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606",
+  "license": "CC BY-SA 4.0",
+  "note": "Lessons arranged for this site. Every Nawat example, its English translation and every vocabulary headword is checked word for word against the cited revision. Explanatory notes are summaries written for learners."
+ },
+ "lessons": [
+  {
+   "id": "nawat-0",
+   "number": 0,
+   "title": "Sounds and spelling",
+   "titleEn": "",
+   "sections": [
+    {
+     "id": "vowels",
+     "heading": "Vowels",
+     "blocks": [
+      {
+       "type": "comment",
+       "text": "Nawat has four basic vowels: **a**, **e**, **i** and **u**. The back vowel **u** is pronounced anywhere between [o] and [u], though the higher, [u]-like sounds are more common."
+      },
+      {
+       "type": "note",
+       "text": "Older Nawat distinguished long and short vowels. That distinction may no longer exist for present-day speakers, so it is not written here."
+      }
+     ]
+    },
+    {
+     "id": "consonants",
+     "heading": "Consonants",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Letter",
+        "Sound",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "p, t, k",
+         "[p], [t], [k]",
+         "**k** often sounds like [ɡ] or [ɣ] between vowels; this varies by dialect."
+        ],
+        [
+         "kw",
+         "[kʷ]",
+         "One sound, a *k* with rounded lips."
+        ],
+        [
+         "tz",
+         "[ts]",
+         ""
+        ],
+        [
+         "ch",
+         "[tʃ]",
+         "As in English *church*."
+        ],
+        [
+         "s",
+         "[s]",
+         ""
+        ],
+        [
+         "sh",
+         "[ʃ]",
+         "As in English *ship*."
+        ],
+        [
+         "j",
+         "[h]",
+         "As in English *house*."
+        ],
+        [
+         "m, n",
+         "[m], [n]",
+         "**n** changes with its neighbours; see below."
+        ],
+        [
+         "l",
+         "[l]",
+         ""
+        ],
+        [
+         "y, w",
+         "[j], [w]",
+         "As in English *yes* and *well*."
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "comment",
+       "text": "Before a vowel, **n** is usually [n]. Before a stop or affricate it takes on that consonant's position in the mouth. Before other consonants, before a pause, and at the end of a word before a vowel, it is usually [ŋ], the *ng* of English *sing*. Some writers spell [ŋ] between vowels as **nh**."
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "naja",
+         "I, me"
+        ],
+        [
+         "nunan",
+         "my mother"
+        ],
+        [
+         "Ken tinemi?",
+         "How are you?"
+        ],
+        [
+         "Kan nemi?",
+         "Where is (he/she/it)?"
+        ],
+        [
+         "Ini ne apan",
+         "This is the river"
+        ],
+        [
+         "Shimutalikan!",
+         "Sit down!"
+        ],
+        [
+         "Ken ajsik?",
+         "How did he/she arrive?"
+        ],
+        [
+         "nemanha",
+         "later, straight away"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stress",
+     "heading": "Stress",
+     "blocks": [
+      {
+       "type": "comment",
+       "text": "Most words are stressed on the second-to-last syllable. A few compounds are stressed on the last syllable, such as **tenkal** *door, patio*, built from **ten** *mouth* and **kal** *house*."
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "tenkal",
+         "door, patio"
+        ],
+        [
+         "ten",
+         "mouth"
+        ],
+        [
+         "kal",
+         "house"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spelling-systems",
+     "heading": "Spelling systems",
+     "blocks": [
+      {
+       "type": "comment",
+       "text": "Almost every author spells Nawat a little differently. These lessons use the IRIN spelling of the Nawat language recovery initiative. Use this table to read older books and school materials, which often write *Náhuat* rather than *Nawat*."
+      },
+      {
+       "type": "table",
+       "caption": "Comparison of spelling systems",
+       "header": [
+        "These lessons (IRIN)",
+        "Geoffroy Rivas / Lemus",
+        "Campbell",
+        "Schultze Jena",
+        "Spanish-based"
+       ],
+       "rows": [
+        [
+         "k",
+         "k",
+         "k",
+         "k",
+         "k, c, qu"
+        ],
+        [
+         "kw",
+         "q",
+         "kw",
+         "ku",
+         "ku, cu"
+        ],
+        [
+         "tz",
+         "z",
+         "ts",
+         "ts",
+         "tz, ts"
+        ],
+        [
+         "ch",
+         "c",
+         "ch",
+         "č",
+         "ch"
+        ],
+        [
+         "sh",
+         "x",
+         "x",
+         "š",
+         "sh"
+        ],
+        [
+         "j",
+         "h",
+         "h",
+         "χ",
+         "j"
+        ],
+        [
+         "u",
+         "u",
+         "u",
+         "u",
+         "u, o"
+        ],
+        [
+         "w",
+         "w",
+         "w",
+         "u",
+         "u, hu, gu, gü"
+        ]
+       ],
+       "targetCols": []
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "naja",
+     "pos": "pron",
+     "gloss": "I, me",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nunan",
+     "pos": "n",
+     "gloss": "my mother",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tenkal",
+     "pos": "n",
+     "gloss": "door, patio",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ten",
+     "pos": "n",
+     "gloss": "mouth",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "kal",
+     "pos": "n",
+     "gloss": "house",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nemanha",
+     "pos": "adv",
+     "gloss": "later, straight away",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "I, me",
+     "target": "naja"
+    },
+    {
+     "english": "my mother",
+     "target": "nunan"
+    },
+    {
+     "english": "How are you?",
+     "target": "Ken tinemi?"
+    },
+    {
+     "english": "Where is (he/she/it)?",
+     "target": "Kan nemi?"
+    },
+    {
+     "english": "This is the river",
+     "target": "Ini ne apan"
+    },
+    {
+     "english": "Sit down!",
+     "target": "Shimutalikan!"
+    },
+    {
+     "english": "How did he/she arrive?",
+     "target": "Ken ajsik?"
+    },
+    {
+     "english": "later, straight away",
+     "target": "nemanha"
+    },
+    {
+     "english": "door, patio",
+     "target": "tenkal"
+    },
+    {
+     "english": "mouth",
+     "target": "ten"
+    },
+    {
+     "english": "house",
+     "target": "kal"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Sounds",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Sounds",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-1",
+   "number": 1,
+   "title": "Ini Carlos",
+   "titleEn": "This is Carlos",
+   "sections": [
+    {
+     "id": "personal-pronouns",
+     "heading": "Personal pronouns",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "",
+        "Singular",
+        "Plural"
+       ],
+       "rows": [
+        [
+         "1st",
+         "**naja** *I/me*",
+         "**tejemet** *we/us*"
+        ],
+        [
+         "2nd",
+         "**taja** *you*",
+         "**anmejemet** *you*"
+        ],
+        [
+         "3rd",
+         "**yaja** *he/him, she/her, it*",
+         "**yejemet** *they/them*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "comment",
+       "text": "Each pronoun has a single form for every job in the sentence: **naja** is both *I* and *me*."
+      }
+     ]
+    },
+    {
+     "id": "no-verb-for-is",
+     "heading": "No verb for *is*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Ini Carlos.",
+         "This is Carlos."
+        ],
+        [
+         "Carlos tumak.",
+         "Carlos is fat."
+        ],
+        [
+         "Yejemet tuj-tumak.",
+         "They are fat."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "A noun or adjective can be the whole predicate, with no verb at all. **tuj-tumak** is the plural of **tumak**, made by repeating the first syllable (more on plurals in Lesson 2)."
+      }
+     ]
+    },
+    {
+     "id": "i-am-you-are",
+     "heading": "*I am*, *you are*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Naja ni-Carlos.",
+         "I am Carlos."
+        ],
+        [
+         "Taja ti-tumak.",
+         "You (sg.) are fat."
+        ],
+        [
+         "Tejemet ti-tuj-tumak.",
+         "We are fat."
+        ],
+        [
+         "Naja te ni-Carlos.",
+         "I am not Carlos."
+        ],
+        [
+         "Naja ni-tumak katka.",
+         "I was fat / used to be fat."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The subject prefixes that verbs use also attach to these predicates: **ni-** for *I*, **ti-** for *you (sg.)* and for *we*. There is no prefix for *he, she, it* or *they*, which is why **Ini Carlos** has none."
+      },
+      {
+       "type": "comment",
+       "text": "Put **te** in front to say *not*. Put **katka** after to move the sentence into the past: *was, used to be*."
+      }
+     ]
+    },
+    {
+     "id": "a-greeting",
+     "heading": "A greeting",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Ken tinemi?",
+         "How are you?"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**ken** means *how?*, and **tinemi** is **nemi** *he is (somewhere)* with the prefix **ti-** *you*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "naja",
+     "pos": "pron",
+     "gloss": "I/me",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "taja",
+     "pos": "pron",
+     "gloss": "you",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "yaja",
+     "pos": "pron",
+     "gloss": "he/him, she/her, it",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tejemet",
+     "pos": "pron",
+     "gloss": "we/us",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "anmejemet",
+     "pos": "pron",
+     "gloss": "you (pl.)",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "yejemet",
+     "pos": "pron",
+     "gloss": "they/them",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ini",
+     "pos": "pron",
+     "gloss": "this",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "katka",
+     "pos": "",
+     "gloss": "was",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nemi",
+     "pos": "v",
+     "gloss": "he is (somewhere)",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ken?",
+     "pos": "adv",
+     "gloss": "how? what like?",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "This is Carlos.",
+     "target": "Ini Carlos."
+    },
+    {
+     "english": "Carlos is fat.",
+     "target": "Carlos tumak."
+    },
+    {
+     "english": "They are fat.",
+     "target": "Yejemet tuj-tumak."
+    },
+    {
+     "english": "I am Carlos.",
+     "target": "Naja ni-Carlos."
+    },
+    {
+     "english": "You (sg.) are fat.",
+     "target": "Taja ti-tumak."
+    },
+    {
+     "english": "We are fat.",
+     "target": "Tejemet ti-tuj-tumak."
+    },
+    {
+     "english": "I am not Carlos.",
+     "target": "Naja te ni-Carlos."
+    },
+    {
+     "english": "I was fat / used to be fat.",
+     "target": "Naja ni-tumak katka."
+    },
+    {
+     "english": "How are you?",
+     "target": "Ken tinemi?"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Non-verbal predicates",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Non-verbal_predicates",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-2",
+   "number": 2,
+   "title": "Ume siwat",
+   "titleEn": "Two women",
+   "sections": [
+    {
+     "id": "the-a-this-that",
+     "heading": "*The*, *a*, *this*, *that*",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Word",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**ne**",
+         "*the*"
+        ],
+        [
+         "**se**",
+         "*a(n)*"
+        ],
+        [
+         "**ini**",
+         "*this*"
+        ],
+        [
+         "**uni**",
+         "*that*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "ne takat",
+         "the man"
+        ],
+        [
+         "ini techan",
+         "this village"
+        ],
+        [
+         "miak kal",
+         "many houses"
+        ],
+        [
+         "ume siwat",
+         "two women"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Determiners and quantifiers come before the noun."
+      }
+     ]
+    },
+    {
+     "id": "counting-to-five",
+     "heading": "Counting to five",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Number",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**se**",
+         "*one*"
+        ],
+        [
+         "**ume**",
+         "*two*"
+        ],
+        [
+         "**yey**",
+         "*three*"
+        ],
+        [
+         "**nawi**",
+         "*four*"
+        ],
+        [
+         "**makwil**",
+         "*five*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Quantifier",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**miak**",
+         "*many*"
+        ],
+        [
+         "**ch(i)upi**",
+         "*few, a few*"
+        ],
+        [
+         "**muchi**",
+         "*all*"
+        ],
+        [
+         "**se(j)se**",
+         "*some, each*"
+        ]
+       ],
+       "targetCols": []
+      }
+     ]
+    },
+    {
+     "id": "plurals",
+     "heading": "Plurals",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "mistun",
+         "cat"
+        ],
+        [
+         "mij-mistun",
+         "cats"
+        ],
+        [
+         "taka-t",
+         "man"
+        ],
+        [
+         "taka-met",
+         "men"
+        ],
+        [
+         "kaj-kal",
+         "houses"
+        ],
+        [
+         "aj-apan",
+         "rivers"
+        ],
+        [
+         "taj-tamal",
+         "tortillas"
+        ],
+        [
+         "ku-j-kunet",
+         "children"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "There are two ways to make a plural. The common one repeats the first syllable, usually adding **j**: **mistun** → **mij-mistun**. The other adds **-met** or **-ket**: **taka-t** → **taka-met**."
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "ume mistun",
+         "two cats"
+        ],
+        [
+         "uni mistun",
+         "that cat"
+        ],
+        [
+         "uni mijmistun",
+         "those cats"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "After a number or another word that already means *more than one*, the noun can stay singular: **ume mistun**. Words like **ne**, **ini** and **uni** never change."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ne",
+     "pos": "det",
+     "gloss": "the",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "se",
+     "pos": "det",
+     "gloss": "a(n); one",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "uni",
+     "pos": "pron",
+     "gloss": "that",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ume",
+     "pos": "num",
+     "gloss": "two",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "yey",
+     "pos": "num",
+     "gloss": "three",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nawi",
+     "pos": "num",
+     "gloss": "four",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "makwil",
+     "pos": "num",
+     "gloss": "five",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "miak",
+     "pos": "quan",
+     "gloss": "many",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "muchi",
+     "pos": "quan",
+     "gloss": "all",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "takat",
+     "pos": "n",
+     "gloss": "man",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "siwat",
+     "pos": "n",
+     "gloss": "woman",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "techan",
+     "pos": "n",
+     "gloss": "village",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "mistun",
+     "pos": "n",
+     "gloss": "cat",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "apan",
+     "pos": "n",
+     "gloss": "river",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tamal",
+     "pos": "n",
+     "gloss": "tortilla",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "kunet",
+     "pos": "n",
+     "gloss": "child",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "the man",
+     "target": "ne takat"
+    },
+    {
+     "english": "this village",
+     "target": "ini techan"
+    },
+    {
+     "english": "many houses",
+     "target": "miak kal"
+    },
+    {
+     "english": "two women",
+     "target": "ume siwat"
+    },
+    {
+     "english": "cat",
+     "target": "mistun"
+    },
+    {
+     "english": "cats",
+     "target": "mij-mistun"
+    },
+    {
+     "english": "man",
+     "target": "taka-t"
+    },
+    {
+     "english": "men",
+     "target": "taka-met"
+    },
+    {
+     "english": "houses",
+     "target": "kaj-kal"
+    },
+    {
+     "english": "rivers",
+     "target": "aj-apan"
+    },
+    {
+     "english": "tortillas",
+     "target": "taj-tamal"
+    },
+    {
+     "english": "children",
+     "target": "ku-j-kunet"
+    },
+    {
+     "english": "two cats",
+     "target": "ume mistun"
+    },
+    {
+     "english": "that cat",
+     "target": "uni mistun"
+    },
+    {
+     "english": "those cats",
+     "target": "uni mijmistun"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Determiners and quantifiers",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Determiners_and_quantifiers",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-3",
+   "number": 3,
+   "title": "Nunan",
+   "titleEn": "My mother",
+   "sections": [
+    {
+     "id": "my-your-his",
+     "heading": "*My*, *your*, *his*",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "",
+        "One owner",
+        "Several owners"
+       ],
+       "rows": [
+        [
+         "1st",
+         "**nu-** *my*",
+         "**tu-** *our*"
+        ],
+        [
+         "2nd",
+         "**mu-** *your*",
+         "**anmu-** *your*"
+        ],
+        [
+         "3rd",
+         "**i-** *his/her/its*",
+         "**in-** *their*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "nu-yak",
+         "my nose"
+        ],
+        [
+         "i-eltiw",
+         "his/her sister"
+        ],
+        [
+         "tu-mistun",
+         "our cat"
+        ],
+        [
+         "mu-techan",
+         "your village"
+        ],
+        [
+         "pal nunan",
+         "for my mother"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Possession is shown by a prefix on the noun that is owned."
+      }
+     ]
+    },
+    {
+     "id": "things-that-always-have-an-owner",
+     "heading": "Things that always have an owner",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "se iyak",
+         "one her-nose"
+        ],
+        [
+         "ne nueltiw",
+         "the my-sister"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Body parts and family members are always owned. Saying *se yak* (*a nose*) or *ne eltiw* (*the sister*) is bad Nawat; give them an owner, as above."
+      }
+     ]
+    },
+    {
+     "id": "endings-that-change",
+     "heading": "Endings that change",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "ne kune-t",
+         "the child"
+        ],
+        [
+         "ne nu-kune-w",
+         "my child"
+        ],
+        [
+         "ne nu-sin",
+         "my maize"
+        ],
+        [
+         "ne es-ti",
+         "the blood"
+        ],
+        [
+         "ne nu-es-yu",
+         "my blood"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Some nouns have one ending when nobody owns them (**-t**, **-ti**) and another when they are owned (**-w**, or no ending). Nouns like **mistun** and **techan** never change."
+      }
+     ]
+    },
+    {
+     "id": "the-boy-s-cat",
+     "heading": "*The boy's cat*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "ne i-mistun ne piltzin",
+         "the boy's cat"
+        ],
+        [
+         "ne mistun pal ne piltzin",
+         "the cat of the boy"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "To name the owner, say the owned thing first with **i-** *his/her*, then the owner: literally *his-cat the boy*. For things that can change hands you can instead use **pal** *of, for*."
+      }
+     ]
+    },
+    {
+     "id": "my-sisters-my-children",
+     "heading": "*My sisters*, *my children*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "nu-elti-w",
+         "my sister"
+        ],
+        [
+         "nu-elti-wan",
+         "my sisters"
+        ],
+        [
+         "nu-kunpa",
+         "my comrade or friend"
+        ],
+        [
+         "nu-kunpawan",
+         "my comrades or friends"
+        ],
+        [
+         "nu-kune-w",
+         "my child"
+        ],
+        [
+         "nu-kuj-kune-w",
+         "my children"
+        ],
+        [
+         "nu-ish",
+         "my eye"
+        ],
+        [
+         "nuj-nu-ish",
+         "my eyes"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Family and other close relations take **-wan** in the plural. Other owned nouns repeat a syllable instead, sometimes of the prefix."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "nu-",
+     "pos": "prefix",
+     "gloss": "my",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "mu-",
+     "pos": "prefix",
+     "gloss": "your",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "i-",
+     "pos": "prefix",
+     "gloss": "his/her/its",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tu-",
+     "pos": "prefix",
+     "gloss": "our",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "anmu-",
+     "pos": "prefix",
+     "gloss": "your (pl.)",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "in-",
+     "pos": "prefix",
+     "gloss": "their",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nunan",
+     "pos": "n",
+     "gloss": "my mother",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nu-elti-w",
+     "pos": "n",
+     "gloss": "my sister",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nu-kune-w",
+     "pos": "n",
+     "gloss": "my child",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nu-kunpa",
+     "pos": "n",
+     "gloss": "my comrade or friend",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nu-ish",
+     "pos": "n",
+     "gloss": "my eye",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nu-yak",
+     "pos": "n",
+     "gloss": "my nose",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "pal",
+     "pos": "prep",
+     "gloss": "of, for",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "my nose",
+     "target": "nu-yak"
+    },
+    {
+     "english": "his/her sister",
+     "target": "i-eltiw"
+    },
+    {
+     "english": "our cat",
+     "target": "tu-mistun"
+    },
+    {
+     "english": "your village",
+     "target": "mu-techan"
+    },
+    {
+     "english": "for my mother",
+     "target": "pal nunan"
+    },
+    {
+     "english": "one her-nose",
+     "target": "se iyak"
+    },
+    {
+     "english": "the my-sister",
+     "target": "ne nueltiw"
+    },
+    {
+     "english": "the child",
+     "target": "ne kune-t"
+    },
+    {
+     "english": "my child",
+     "target": "ne nu-kune-w"
+    },
+    {
+     "english": "my maize",
+     "target": "ne nu-sin"
+    },
+    {
+     "english": "the blood",
+     "target": "ne es-ti"
+    },
+    {
+     "english": "my blood",
+     "target": "ne nu-es-yu"
+    },
+    {
+     "english": "the boy's cat",
+     "target": "ne i-mistun ne piltzin"
+    },
+    {
+     "english": "the cat of the boy",
+     "target": "ne mistun pal ne piltzin"
+    },
+    {
+     "english": "my sister",
+     "target": "nu-elti-w"
+    },
+    {
+     "english": "my sisters",
+     "target": "nu-elti-wan"
+    },
+    {
+     "english": "my comrade or friend",
+     "target": "nu-kunpa"
+    },
+    {
+     "english": "my comrades or friends",
+     "target": "nu-kunpawan"
+    },
+    {
+     "english": "my child",
+     "target": "nu-kune-w"
+    },
+    {
+     "english": "my children",
+     "target": "nu-kuj-kune-w"
+    },
+    {
+     "english": "my eye",
+     "target": "nu-ish"
+    },
+    {
+     "english": "my eyes",
+     "target": "nuj-nu-ish"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Possession",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Possession",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-4",
+   "number": 4,
+   "title": "Nikpia se tiltik mistun",
+   "titleEn": "I have a black cat",
+   "sections": [
+    {
+     "id": "who-is-doing-it",
+     "heading": "Who is doing it",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "",
+        "panu *pass*",
+        "-pia *have (it)*"
+       ],
+       "rows": [
+        [
+         "I",
+         "**ni**panu",
+         "**nik**pia"
+        ],
+        [
+         "you (sg.)",
+         "**ti**panu",
+         "**tik**pia"
+        ],
+        [
+         "he, she, it",
+         "panu",
+         "**ki**pia"
+        ],
+        [
+         "we",
+         "**ti**panu**t**",
+         "**tik**pia**t**"
+        ],
+        [
+         "you (pl.)",
+         "**an**panu**t**",
+         "**anki**pia**t**"
+        ],
+        [
+         "they",
+         "panu**t**",
+         "**ki**pia**t**"
+        ]
+       ],
+       "targetCols": [
+        1,
+        2
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Every verb starts with a prefix for its subject: **ni-** *I*, **ti-** *you* or *we*, **an-** *you (pl.)*, and nothing for *he, she, it, they*. A plural subject also adds **-t** at the end."
+      }
+     ]
+    },
+    {
+     "id": "doing-it-to-something",
+     "heading": "Doing it to something",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Nuteku tekiti tik ne mil.",
+         "My father works in the cornfield."
+        ],
+        [
+         "Taika tichuka?",
+         "Why are you crying?"
+        ],
+        [
+         "Ne kujkunet kuchit.",
+         "The children are sleeping."
+        ],
+        [
+         "(Naja) nikpia se tiltik mistun.",
+         "I have a black cat."
+        ],
+        [
+         "(Tejemet) tiktemuat kwawit tik ne kujtan.",
+         "We are looking for wood in the forest."
+        ],
+        [
+         "Taika tinechtemua?",
+         "Why are you looking for me?"
+        ],
+        [
+         "(Naja) nikinnutza ne kujkunet.",
+         "I am calling the children."
+        ],
+        [
+         "Nuteku kipia chiupi tumin.",
+         "My father has some money."
+        ],
+        [
+         "Te nechkakit ne kujkunet.",
+         "The children cannot (do not) hear me."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "A verb with an object adds an object prefix after the subject prefix: **ki-** *him, her, it* (shortened to **-k-** after **ni-**, **ti-** or **shi-**), **nech-** *me*, **metz-** *you*, **tech-** *us*, **kin-** *them*."
+      }
+     ]
+    },
+    {
+     "id": "learning-nawat",
+     "heading": "Learning Nawat",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Yejemet mumachtiat Nawat.",
+         "They learn (or study) Nawat."
+        ],
+        [
+         "Yaja kinmachtia Nawat.",
+         "He teaches them Nawat."
+        ],
+        [
+         "Naja niyaw nimumachtia Nawat.",
+         "I am going to (or I will) learn Nawat."
+        ],
+        [
+         "Taja tiweli titaketza yek.",
+         "You can speak well."
+        ],
+        [
+         "Tejemet tinemit titakwat.",
+         "We are eating."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Two verbs can sit side by side, both carrying the subject prefix: **niyaw nimumachtia** is literally *I go I learn*."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "panu",
+     "pos": "v",
+     "gloss": "pass",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "-pia",
+     "pos": "v",
+     "gloss": "have",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "kuchi",
+     "pos": "v",
+     "gloss": "sleep",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "-kwa",
+     "pos": "v",
+     "gloss": "eat",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "yawi",
+     "pos": "v",
+     "gloss": "go",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "witz",
+     "pos": "v",
+     "gloss": "come",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "mu-machtia",
+     "pos": "v",
+     "gloss": "learn, study",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ta-machtia",
+     "pos": "v",
+     "gloss": "teach (something)",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "taketza",
+     "pos": "v",
+     "gloss": "he talks",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "kwawit",
+     "pos": "n",
+     "gloss": "tree, wood, stick",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "My father works in the cornfield.",
+     "target": "Nuteku tekiti tik ne mil."
+    },
+    {
+     "english": "Why are you crying?",
+     "target": "Taika tichuka?"
+    },
+    {
+     "english": "The children are sleeping.",
+     "target": "Ne kujkunet kuchit."
+    },
+    {
+     "english": "I have a black cat.",
+     "target": "(Naja) nikpia se tiltik mistun."
+    },
+    {
+     "english": "We are looking for wood in the forest.",
+     "target": "(Tejemet) tiktemuat kwawit tik ne kujtan."
+    },
+    {
+     "english": "Why are you looking for me?",
+     "target": "Taika tinechtemua?"
+    },
+    {
+     "english": "I am calling the children.",
+     "target": "(Naja) nikinnutza ne kujkunet."
+    },
+    {
+     "english": "My father has some money.",
+     "target": "Nuteku kipia chiupi tumin."
+    },
+    {
+     "english": "The children cannot (do not) hear me.",
+     "target": "Te nechkakit ne kujkunet."
+    },
+    {
+     "english": "They learn (or study) Nawat.",
+     "target": "Yejemet mumachtiat Nawat."
+    },
+    {
+     "english": "He teaches them Nawat.",
+     "target": "Yaja kinmachtia Nawat."
+    },
+    {
+     "english": "I am going to (or I will) learn Nawat.",
+     "target": "Naja niyaw nimumachtia Nawat."
+    },
+    {
+     "english": "You can speak well.",
+     "target": "Taja tiweli titaketza yek."
+    },
+    {
+     "english": "We are eating.",
+     "target": "Tejemet tinemit titakwat."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Subject and object indices",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Subject_and_object_indices",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-5",
+   "number": 5,
+   "title": "Kan nemi?",
+   "titleEn": "Where is it?",
+   "sections": [
+    {
+     "id": "question-words",
+     "heading": "Question words",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Word",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**ká**",
+         "*who?*"
+        ],
+        [
+         "**tey / tay**",
+         "*what?*"
+        ],
+        [
+         "**katiawel?**",
+         "*which one?*"
+        ],
+        [
+         "**kan?**",
+         "*where?*"
+        ],
+        [
+         "**ken?**",
+         "*how? what like?*"
+        ],
+        [
+         "**keman?**",
+         "*when?*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Kan nemi?",
+         "Where is (he/she/it)?"
+        ],
+        [
+         "Ken ajsik?",
+         "How did he/she arrive?"
+        ],
+        [
+         "Taika tichuka?",
+         "Why are you crying?"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "The question word usually comes right before the verb."
+      }
+     ]
+    },
+    {
+     "id": "here-there-now",
+     "heading": "Here, there, now",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Word",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "**nikan**",
+         "*here*"
+        ],
+        [
+         "**ikuni**",
+         "*there* (far away)"
+        ],
+        [
+         "**ne**",
+         "*there*"
+        ],
+        [
+         "**ash(k)an**",
+         "*now, today*"
+        ],
+        [
+         "**kwakuni**",
+         "*then*"
+        ],
+        [
+         "**nemanha**",
+         "*later*"
+        ]
+       ],
+       "targetCols": []
+      }
+     ]
+    },
+    {
+     "id": "to-in-on-with",
+     "heading": "*To*, *in*, *on*, *with*",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Word",
+        "Meaning",
+        "Example"
+       ],
+       "rows": [
+        [
+         "**ka**",
+         "*to, at*",
+         "**ka tiupan** *to the church*, **ka tayua** *at night*"
+        ],
+        [
+         "**tik**",
+         "*in, to, from*",
+         "**tik ne techan** *in/to/from the village*, **tik Nawat** *in Nawat*"
+        ],
+        [
+         "**pak**",
+         "*on*",
+         "**pak ne metat** *on the grinding stone*"
+        ],
+        [
+         "**tech**",
+         "*at, by, near, to*",
+         "**tech ne apan** *by the river*, **tech ne siwat** *to the woman*"
+        ],
+        [
+         "**wan**",
+         "*with*",
+         "**wan ne siwat** *with the woman*"
+        ],
+        [
+         "**chan**",
+         "*at someone's house*",
+         "**chan ne siwat** *at/to/from the woman's house*"
+        ],
+        [
+         "**pal**",
+         "*of, for*",
+         "**pal nunan** *for my mother*"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Naja niyaw Sentzunat.",
+         "I am going to Sonsonate."
+        ],
+        [
+         "Yaja nemi Awachapan.",
+         "She is in Ahuachapán."
+        ],
+        [
+         "se siwat pal nutechan",
+         "a woman from my village"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Place names often need no preposition. You can also say **Naja niyaw ka Sentzunat** and **Yaja nemi tik Awachapan**."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "kan?",
+     "pos": "adv",
+     "gloss": "where?",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "keman?",
+     "pos": "adv",
+     "gloss": "when?",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ká",
+     "pos": "pron",
+     "gloss": "who?",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tey/tay",
+     "pos": "pron",
+     "gloss": "what?",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nikan",
+     "pos": "adv",
+     "gloss": "here",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ikuni",
+     "pos": "adv",
+     "gloss": "there",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ash(k)an",
+     "pos": "adv",
+     "gloss": "now, today",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "ka",
+     "pos": "prep",
+     "gloss": "to, at",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tik",
+     "pos": "prep",
+     "gloss": "in, to, from",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "pak",
+     "pos": "prep",
+     "gloss": "on",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tech",
+     "pos": "prep",
+     "gloss": "at, by, near, to",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "wan",
+     "pos": "prep",
+     "gloss": "with; and",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "chan",
+     "pos": "prep",
+     "gloss": "at/to/from the house of",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "Where is (he/she/it)?",
+     "target": "Kan nemi?"
+    },
+    {
+     "english": "How did he/she arrive?",
+     "target": "Ken ajsik?"
+    },
+    {
+     "english": "Why are you crying?",
+     "target": "Taika tichuka?"
+    },
+    {
+     "english": "I am going to Sonsonate.",
+     "target": "Naja niyaw Sentzunat."
+    },
+    {
+     "english": "She is in Ahuachapán.",
+     "target": "Yaja nemi Awachapan."
+    },
+    {
+     "english": "a woman from my village",
+     "target": "se siwat pal nutechan"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Case, prepositions and relationals",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Case,_prepositions_and_relationals",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-6",
+   "number": 6,
+   "title": "Tesu nikmati",
+   "titleEn": "I don't know",
+   "sections": [
+    {
+     "id": "saying-no-and-not",
+     "heading": "Saying *no* and *not*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Ne siwatket inte walajtiwit.",
+         "The women have not come."
+        ],
+        [
+         "Tesu nikmati.",
+         "I do not know."
+        ],
+        [
+         "Naja te ni-Carlos.",
+         "I am not Carlos."
+        ],
+        [
+         "Yejemet inte takwajket nian atiket.",
+         "They neither ate nor drank."
+        ],
+        [
+         "Inte nikmati tatka (datka)",
+         "I know nothing"
+        ],
+        [
+         "Maka shalmukwepa!",
+         "Don't come back!"
+        ],
+        [
+         "Maka shikilwi aka!",
+         "Do not tell anyone!"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**inte** (short forms **te** and **tesu**) goes right before the verb. **nian** means *nor*. **maka** forbids: *don't!*"
+      }
+     ]
+    },
+    {
+     "id": "asking-and-answering",
+     "heading": "Asking and answering",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Taja tikmati?",
+         "Do you know?"
+        ],
+        [
+         "Tikneki se? – Nikneki",
+         "Would you like one? – I would"
+        ],
+        [
+         "Weli titaketza Nawat? – Weli",
+         "Can you speak Nawat? – I can"
+        ],
+        [
+         "Tikitak uni takat ka ne? – Te nikitak",
+         "Did you see that man over there? – I did not"
+        ],
+        [
+         "Taika te!",
+         "Why not!"
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "A yes-no question has the same words as the statement. Answer *yes* with **E**, **Ej** or **Eje**, or by repeating the verb for yourself: **Nikneki** *I would*. Answer *no* with **Inte**, **Te** or **Tesu**, or with the negated verb."
+      }
+     ]
+    },
+    {
+     "id": "still-already-not-yet",
+     "heading": "*Still*, *already*, *not yet*",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Nemi takwal.",
+         "There is some food."
+        ],
+        [
+         "Nemia takwal.",
+         "There is food now."
+        ],
+        [
+         "Nemiuk takwal.",
+         "There is still food."
+        ],
+        [
+         "Inte (te, tesu) nemi takwal.",
+         "There is no food."
+        ],
+        [
+         "Intea (teya, teya su) nemi takwal.",
+         "There is no more food."
+        ],
+        [
+         "Inteuk (teyuk) nemi takwal.",
+         "There is no food yet."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "**-a** marks a new situation (*now, already*); **-uk** marks one that continues (*still, yet*). In a negative sentence they go on the negative word."
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "inte",
+     "pos": "neg",
+     "gloss": "not, no",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tesu",
+     "pos": "neg",
+     "gloss": "not, no",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "maka",
+     "pos": "neg",
+     "gloss": "don't!",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "E / Ej / Eje",
+     "pos": "",
+     "gloss": "yes",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "Nusan",
+     "pos": "adv",
+     "gloss": "also",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "aka",
+     "pos": "pron",
+     "gloss": "anybody",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tatka",
+     "pos": "pron",
+     "gloss": "anything",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "inte keman",
+     "pos": "adv",
+     "gloss": "never",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nemi",
+     "pos": "v",
+     "gloss": "he is (somewhere)",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "The women have not come.",
+     "target": "Ne siwatket inte walajtiwit."
+    },
+    {
+     "english": "I do not know.",
+     "target": "Tesu nikmati."
+    },
+    {
+     "english": "I am not Carlos.",
+     "target": "Naja te ni-Carlos."
+    },
+    {
+     "english": "They neither ate nor drank.",
+     "target": "Yejemet inte takwajket nian atiket."
+    },
+    {
+     "english": "I know nothing",
+     "target": "Inte nikmati tatka (datka)"
+    },
+    {
+     "english": "Don't come back!",
+     "target": "Maka shalmukwepa!"
+    },
+    {
+     "english": "Do not tell anyone!",
+     "target": "Maka shikilwi aka!"
+    },
+    {
+     "english": "Do you know?",
+     "target": "Taja tikmati?"
+    },
+    {
+     "english": "Would you like one? – I would",
+     "target": "Tikneki se? – Nikneki"
+    },
+    {
+     "english": "Can you speak Nawat? – I can",
+     "target": "Weli titaketza Nawat? – Weli"
+    },
+    {
+     "english": "Did you see that man over there? – I did not",
+     "target": "Tikitak uni takat ka ne? – Te nikitak"
+    },
+    {
+     "english": "Why not!",
+     "target": "Taika te!"
+    },
+    {
+     "english": "There is some food.",
+     "target": "Nemi takwal."
+    },
+    {
+     "english": "There is food now.",
+     "target": "Nemia takwal."
+    },
+    {
+     "english": "There is still food.",
+     "target": "Nemiuk takwal."
+    },
+    {
+     "english": "There is no food.",
+     "target": "Inte (te, tesu) nemi takwal."
+    },
+    {
+     "english": "There is no more food.",
+     "target": "Intea (teya, teya su) nemi takwal."
+    },
+    {
+     "english": "There is no food yet.",
+     "target": "Inteuk (teyuk) nemi takwal."
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Negation",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Negation",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "nawat-7",
+   "number": 7,
+   "title": "Shikalaki wan shimutali!",
+   "titleEn": "Come in and sit down!",
+   "sections": [
+    {
+     "id": "telling-someone-to-do-something",
+     "heading": "Telling someone to do something",
+     "blocks": [
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Shikalaki wan shimutali!",
+         "Come in and sit down!"
+        ],
+        [
+         "Shimutalikan!",
+         "Sit down!"
+        ],
+        [
+         "Yawi metzilwia ma shimutali.",
+         "She will tell you to sit down."
+        ],
+        [
+         "Kilwij ma walmukwepa.",
+         "He told her to come back (or: that she should come back)."
+        ],
+        [
+         "Nikneki ma shinaka.",
+         "I want you to stay."
+        ],
+        [
+         "Nikneki ma shitakwika.",
+         "I want you to sing."
+        ]
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "Commands use **shi-** for *you*; **-kan** at the end makes them plural. Put **ma** in front for *that ... should*, the subjunctive."
+      }
+     ]
+    },
+    {
+     "id": "tense-endings",
+     "heading": "Tense endings",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": null,
+       "header": [
+        "Tense",
+        "Singular",
+        "Plural"
+       ],
+       "rows": [
+        [
+         "Present",
+         "(none)",
+         "-t"
+        ],
+        [
+         "Past",
+         "-ki, -k, -, -j",
+         "-ket"
+        ],
+        [
+         "Perfect",
+         "-tuk",
+         "-tiwit"
+        ],
+        [
+         "Future",
+         "-s",
+         "-sket"
+        ],
+        [
+         "Conditional",
+         "-skia",
+         "-skiat"
+        ],
+        [
+         "Imperfect / pluperfect",
+         "-tuya",
+         "-tuyat"
+        ],
+        [
+         "Subjunctive / imperative",
+         "(none)",
+         "-kan"
+        ]
+       ],
+       "targetCols": []
+      },
+      {
+       "type": "comment",
+       "text": "Tenses are suffixes on the verb. The plural **-t** combines with each one."
+      },
+      {
+       "type": "model",
+       "pairs": [
+        [
+         "Ne piltzin pejki chuka.",
+         "The boy started to cry."
+        ],
+        [
+         "Ne siwat nechmakak ne tumin.",
+         "The woman gave me the money."
+        ],
+        [
+         "Niwalajtuk nikan pal titaketzat.",
+         "I have come here so that we may talk."
+        ],
+        [
+         "Naja niknekiskia nimetzpalewia.",
+         "I would like to help you."
+        ],
+        [
+         "Nikpia se kumit tentuk wan et.",
+         "I have a pot full of beans."
+        ],
+        [
+         "Yaja nusan walaj",
+         "She also came"
+        ],
+        [
+         "Naja nusan te nikneki nitakwa",
+         "I don't want to eat either"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "term": "ma",
+     "pos": "part",
+     "gloss": "that ... should (subjunctive)",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "wan",
+     "pos": "conj",
+     "gloss": "and; with",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "nusan",
+     "pos": "adv",
+     "gloss": "also",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "-kwa",
+     "pos": "v",
+     "gloss": "eat",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "kuchi",
+     "pos": "v",
+     "gloss": "sleep",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "tajtani",
+     "pos": "v",
+     "gloss": "ask",
+     "note": null,
+     "section": null
+    },
+    {
+     "term": "mutalua",
+     "pos": "v",
+     "gloss": "run",
+     "note": null,
+     "section": null
+    }
+   ],
+   "review": [
+    {
+     "english": "Come in and sit down!",
+     "target": "Shikalaki wan shimutali!"
+    },
+    {
+     "english": "Sit down!",
+     "target": "Shimutalikan!"
+    },
+    {
+     "english": "She will tell you to sit down.",
+     "target": "Yawi metzilwia ma shimutali."
+    },
+    {
+     "english": "He told her to come back (or: that she should come back).",
+     "target": "Kilwij ma walmukwepa."
+    },
+    {
+     "english": "I want you to stay.",
+     "target": "Nikneki ma shinaka."
+    },
+    {
+     "english": "I want you to sing.",
+     "target": "Nikneki ma shitakwika."
+    },
+    {
+     "english": "The boy started to cry.",
+     "target": "Ne piltzin pejki chuka."
+    },
+    {
+     "english": "The woman gave me the money.",
+     "target": "Ne siwat nechmakak ne tumin."
+    },
+    {
+     "english": "I have come here so that we may talk.",
+     "target": "Niwalajtuk nikan pal titaketzat."
+    },
+    {
+     "english": "I would like to help you.",
+     "target": "Naja niknekiskia nimetzpalewia."
+    },
+    {
+     "english": "I have a pot full of beans.",
+     "target": "Nikpia se kumit tentuk wan et."
+    },
+    {
+     "english": "She also came",
+     "target": "Yaja nusan walaj"
+    },
+    {
+     "english": "I don't want to eat either",
+     "target": "Naja nusan te nikneki nitakwa"
+    }
+   ],
+   "readings": [],
+   "source": {
+    "work": "Nawat grammar (Wikipedia)",
+    "page": "Nawat grammar § Tenses",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nawat_grammar&oldid=1376224606#Tenses",
+    "revid": 1376224606,
+    "timestamp": "2026-09-22T21:37:40Z",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}
