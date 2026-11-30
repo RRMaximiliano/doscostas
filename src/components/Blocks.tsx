@@ -7,17 +7,17 @@ export function BlockView({ block, lang, hideEnglish }: { block: Block; lang: La
   switch (block.type) {
     case "model":
       return (
-        <ol className="model">
+        <ul className="examples">
           {block.pairs.map(([target, english], i) => (
             <li key={i}>
               <Sentence lang={lang} text={target} />
               <Translation text={english} hidden={hideEnglish} />
             </li>
           ))}
-        </ol>
+        </ul>
       );
     case "exercise":
-      return <Exercise block={block} lang={lang} />;
+      return <Practice block={block} lang={lang} />;
     case "comment":
     case "text":
       return (
@@ -68,12 +68,12 @@ export function BlockView({ block, lang, hideEnglish }: { block: Block; lang: La
   }
 }
 
-/** English under a target sentence. When hidden, it can be revealed one line at a time. */
+/** English under a target sentence. When hidden, each line can be revealed on its own. */
 function Translation({ text, hidden }: { text: string; hidden: boolean }) {
   const [shown, setShown] = useState(false);
   if (!hidden || shown) {
     return (
-      <span className="english">
+      <span className="english appear">
         <Md text={text} />
       </span>
     );
@@ -85,10 +85,25 @@ function Translation({ text, hidden }: { text: string; hidden: boolean }) {
   );
 }
 
-function Exercise({ block, lang }: { block: Extract<Block, { type: "exercise" }>; lang: LanguageId }) {
+const ENGLISH = /\b(the|is|are|what|who|where|my|your|do|does|did|you|he|she|it|they|we|and|to|in|of|not)\b/i;
+
+function looksEnglish(lines: string[]): boolean {
+  const hits = lines.filter((l) => ENGLISH.test(l.replace(/\*/g, ""))).length;
+  return hits > lines.length / 2;
+}
+
+function Practice({
+  block,
+  lang,
+  title = "Practice",
+}: {
+  block: Extract<Block, { type: "exercise" }>;
+  lang: LanguageId;
+  title?: string;
+}) {
   const [open, setOpen] = useState<Set<number>>(new Set());
   const all = open.size === block.items.length;
-  // Some drills go target → English, some English → target, some target → target.
+  // Drills go target → English, English → target, or target → target.
   const promptIsTarget = !looksEnglish(block.items.map((i) => i.prompt));
   const answerIsTarget = !looksEnglish(block.items.map((i) => i.answer));
   const show = (text: string, isTarget: boolean) =>
@@ -100,28 +115,28 @@ function Exercise({ block, lang }: { block: Extract<Block, { type: "exercise" }>
       </span>
     );
   return (
-    <section className="exercise" aria-label="Exercise">
-      <div className="exercise-head">
-        <h4>Try it</h4>
+    <section className="practice" aria-label={title}>
+      <div className="practice-head">
+        <h3>{title}</h3>
         <button
           type="button"
-          className="link-button"
+          className="text-button"
           onClick={() => setOpen(all ? new Set() : new Set(block.items.map((_, i) => i)))}
         >
-          {all ? "Hide all answers" : "Show all answers"}
+          {all ? "Hide answers" : "Show all answers"}
         </button>
       </div>
       {block.instructions.map((t, i) => (
-        <p key={i} className="exercise-instr">
+        <p key={i} className="practice-instr">
           <Md text={t} />
         </p>
       ))}
-      <ol className="exercise-items">
+      <ol className="drill">
         {block.items.map((item, i) => (
           <li key={i}>
-            {show(item.prompt, promptIsTarget)}
+            <span className="drill-prompt">{show(item.prompt, promptIsTarget)}</span>
             {open.has(i) ? (
-              <span className="answer">{show(item.answer, answerIsTarget)}</span>
+              <span className="drill-answer appear">{show(item.answer, answerIsTarget)}</span>
             ) : (
               <button type="button" className="reveal" onClick={() => setOpen(new Set(open).add(i))}>
                 Show answer
@@ -134,18 +149,11 @@ function Exercise({ block, lang }: { block: Extract<Block, { type: "exercise" }>
   );
 }
 
-const ENGLISH = /\b(the|is|are|what|who|where|my|your|do|does|did|you|he|she|it|they|we|and|to|in|of|not)\b/i;
-
-function looksEnglish(lines: string[]): boolean {
-  const hits = lines.filter((l) => ENGLISH.test(l.replace(/\*/g, ""))).length;
-  return hits > lines.length / 2;
-}
-
 export function ReadingView({ reading, lang, hideEnglish }: { reading: Reading; lang: LanguageId; hideEnglish: boolean }) {
   const [showEnglish, setShowEnglish] = useState(!hideEnglish);
   return (
-    <section className="reading">
-      <h3 className="reading-title">
+    <div className="reading">
+      <h3 className="reading-title" lang={lang === "miskito" ? "miq" : "ppl"}>
         <Md text={reading.title} />
       </h3>
       <div className="reading-body">
@@ -153,11 +161,11 @@ export function ReadingView({ reading, lang, hideEnglish }: { reading: Reading; 
           <Sentence key={i} lang={lang} text={p} as="p" />
         ))}
       </div>
-      <button type="button" className="link-button" onClick={() => setShowEnglish(!showEnglish)}>
+      <button type="button" className="text-button" onClick={() => setShowEnglish(!showEnglish)}>
         {showEnglish ? "Hide translation" : "Show translation"}
       </button>
       {showEnglish && (
-        <div className="reading-english">
+        <div className="reading-english appear">
           {reading.english.map((p, i) => (
             <p key={i}>
               <Md text={p} />
@@ -166,11 +174,16 @@ export function ReadingView({ reading, lang, hideEnglish }: { reading: Reading; 
         </div>
       )}
       {reading.questions.length > 0 && (
-        <Exercise
+        <Practice
           lang={lang}
-          block={{ type: "exercise", instructions: ["Answer in the language of the text."], items: reading.questions.map((q) => ({ prompt: q.question, answer: q.answer })) }}
+          title="Questions on the text"
+          block={{
+            type: "exercise",
+            instructions: ["Answer in Miskito."],
+            items: reading.questions.map((q) => ({ prompt: q.question, answer: q.answer })),
+          }}
         />
       )}
-    </section>
+    </div>
   );
 }

@@ -21,7 +21,22 @@ pinned to a page revision:
 | Miskito | [Miskitu Aisas!](https://en.wikibooks.org/wiki/Miskito/Contents) (Wikibooks) | Pronunciation and lessons 1–10 converted by `scripts/build_miskito.py`. Text is not reworded. |
 | Nawat | [Nawat grammar](https://en.wikipedia.org/wiki/Nawat_grammar) (Wikipedia) | Lessons 0–7 arranged in `scripts/build_nawat.py`. The build fails if any Nawat example, its translation, or a vocabulary headword is not found word for word in the source. |
 
-Word glosses on hover come only from each course's own vocabulary lists.
+Word glosses on tap come only from each course's own vocabulary lists.
+
+## Images
+
+Each lesson has a public-domain plate from Wikimedia Commons: stone
+sculptures from Zapatera and Ometepe drawn for Carl Bovallius's *Nicaraguan
+Antiquities* (1886) for Nawat, and 18th- and 19th-century charts of the
+Mosquito Shore for Miskito. `scripts/fetch_plates.py` downloads them,
+refuses anything not marked public domain, converts them to WebP and writes
+credits to `content/plates.json`. The About page lists every credit.
+
+## Design
+
+`DESIGN.md` documents the colour tokens, type and rules. In short: Geist
+for the interface, Newsreader for anything in Miskito or Nawat, plates on a
+light mount, no decorative chrome.
 
 ## Run it
 
@@ -36,6 +51,7 @@ pnpm build        # type-check and build to dist/
 ```sh
 python3 scripts/fetch_sources.py            # download sources (skips files already present)
 python3 scripts/fetch_sources.py --refresh  # re-download newest revisions
+python3 scripts/fetch_plates.py             # download plates (needs cwebp for WebP)
 pnpm content                                # regenerate content/*.json
 ```
 
@@ -50,9 +66,10 @@ stderr.
 ## Layout
 
 ```
-scripts/   fetch_sources.py, build_miskito.py, build_nawat.py
+scripts/   fetch_sources.py, fetch_plates.py, build_miskito.py, build_nawat.py
 sources/   pinned wikitext snapshots (CC BY-SA 4.0)
-content/   generated lesson JSON (CC BY-SA 4.0)
+content/   generated lesson JSON (CC BY-SA 4.0) and plate credits
+public/    plates (public domain)
 src/       React + TypeScript site (Vite)
 ```
 

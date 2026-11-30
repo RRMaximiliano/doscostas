@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
 import { courses } from "../content";
 import { Md } from "../md";
+import { lessonPlate } from "../plates";
 import { href } from "../router";
 import { dueCards, grade, useStore, type Card, type Grade } from "../store";
 import type { LanguageId } from "../types";
+import { Plate } from "./Plate";
 import { Sentence } from "./Sentence";
 
 const ask: Record<Card["kind"], (lang: string) => string> = {
   recognize: () => "What does this mean?",
-  produce: (lang) => `Say it in ${lang}`,
-  sentence: (lang) => `Say it in ${lang}`,
+  produce: (lang) => `How do you say this in ${lang}?`,
+  sentence: (lang) => `Say this in ${lang}`,
 };
 
 export function Review({ lang }: { lang?: LanguageId }) {
@@ -23,7 +25,7 @@ export function Review({ lang }: { lang?: LanguageId }) {
   useEffect(() => {
     if (!card) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLElement && e.target.closest("input, textarea, select")) return;
+      if (e.target instanceof HTMLElement && e.target.closest("input, textarea, select, button")) return;
       if (!revealed && (e.key === " " || e.key === "Enter")) {
         e.preventDefault();
         setRevealed(true);
@@ -39,35 +41,37 @@ export function Review({ lang }: { lang?: LanguageId }) {
   const total = Object.keys(store.cards).length;
 
   return (
-    <div className="review">
+    <div className="page review">
       <header className="review-head">
         <h1>Review</h1>
-        <nav className="deck-tabs" aria-label="Choose a deck">
+        <nav className="segmented" aria-label="Choose a deck">
           <a href={href.review()} aria-current={!lang ? "page" : undefined}>
-            Both <span className="count">{counts()}</span>
+            Both <span className="seg-count">{counts()}</span>
           </a>
           <a href={href.review("nawat")} aria-current={lang === "nawat" ? "page" : undefined}>
-            Nawat <span className="count">{counts("nawat")}</span>
+            Nawat <span className="seg-count">{counts("nawat")}</span>
           </a>
           <a href={href.review("miskito")} aria-current={lang === "miskito" ? "page" : undefined}>
-            Miskito <span className="count">{counts("miskito")}</span>
+            Miskito <span className="seg-count">{counts("miskito")}</span>
           </a>
         </nav>
       </header>
 
       {card ? (
         <div className={`card lang-${card.lang}`}>
-          <p className="card-ask">
-            {ask[card.kind](courses[card.lang].name)}
-            <span className="card-from">
+          <div className="card-meta">
+            <Plate framing={lessonPlate(card.lang, card.lesson)} variant="thumb" caption={false} />
+            <span>
               {courses[card.lang].name}, lesson {card.lesson}
             </span>
-          </p>
+            <span className="card-left">{due.length} to go</span>
+          </div>
+          <p className="card-ask">{ask[card.kind](courses[card.lang].name)}</p>
           <div className="card-front">
             {card.kind === "recognize" ? (
               <Sentence lang={card.lang} text={card.front} lookup={false} />
             ) : (
-              <span className="english">
+              <span className="card-english">
                 <Md text={card.front} />
               </span>
             )}
@@ -75,9 +79,9 @@ export function Review({ lang }: { lang?: LanguageId }) {
           </div>
           {revealed ? (
             <>
-              <div className="card-back">
+              <div className="card-back appear">
                 {card.kind === "recognize" ? (
-                  <span className="english">
+                  <span className="card-english">
                     <Md text={card.back} />
                   </span>
                 ) : (
@@ -97,23 +101,26 @@ export function Review({ lang }: { lang?: LanguageId }) {
               </div>
             </>
           ) : (
-            <button type="button" className="primary show" onClick={() => setRevealed(true)}>
+            <button type="button" className="button show-answer" onClick={() => setRevealed(true)}>
               Show answer <kbd>Space</kbd>
             </button>
           )}
-          <p className="card-left">{due.length} left today</p>
         </div>
       ) : (
         <div className="empty">
           {total === 0 ? (
-            <p>
-              Your deck is empty. Open a lesson and choose <em>Add cards to review</em> to start.
-            </p>
+            <>
+              <h2>Your deck is empty</h2>
+              <p>Open any lesson and choose “Add cards to review”. Its words and sentences will show up here.</p>
+            </>
           ) : (
-            <p>Nothing is due{lang ? ` in ${courses[lang].name}` : ""}. Come back later, or add another lesson's cards.</p>
+            <>
+              <h2>Nothing to review{lang ? ` in ${courses[lang].name}` : ""}</h2>
+              <p>Cards come back as they fall due. Add another lesson to keep going.</p>
+            </>
           )}
-          <a className="primary" href={href.home}>
-            Go to lessons
+          <a className="button" href={href.home}>
+            Browse lessons
           </a>
         </div>
       )}
