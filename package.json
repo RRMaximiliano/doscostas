@@ -21,5 +21,11 @@
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
+  },
+  "packageManager": "pnpm@10.26.2",
+  "homepage": "https://rrmaximiliano.github.io/doscostas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rrmaximiliano/doscostas"
   }
 }

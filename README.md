@@ -1,5 +1,7 @@
 # Dos Costas
 
+Live site: <https://rrmaximiliano.github.io/doscostas/>
+
 A study site for two Indigenous languages of Nicaragua:
 
 - **Miskito** (Miskitu), the living language of the Caribbean coast.
@@ -45,6 +47,9 @@ pnpm install
 pnpm dev          # http://localhost:5173
 pnpm build        # type-check and build to dist/
 ```
+
+Pushing to `main` deploys the site to GitHub Pages through
+`.github/workflows/pages.yml`.
 
 ## Rebuild the content
 
